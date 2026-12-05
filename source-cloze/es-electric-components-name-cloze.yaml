@@ -22,7 +22,7 @@ Show_max: 0
 - Title: Identificar Pulsador n.a.
   Image: ../images/electric-simbolo-pulsador-na.png
   Image_width: 180
-  Cloze: Este componente se llama {pulsador} normalmente abierto.
+  Cloze: Este componente se llama {pulsador} normalmente {abierto}.
 
 - Title: Identificar Interruptor
   Image: ../images/electric-simbolo-interruptor.png
@@ -47,7 +47,7 @@ Show_max: 0
 - Title: Identificar LED
   Image: ../images/electric-simbolo-led.png
   Image_width: 180
-  Cloze: Este componente se llama {diodo LED}.
+  Cloze: Este componente se llama {diodo} {LED}.
 
 - Title: Identificar Bombilla
   Image: ../images/electric-simbolo-lampara.png
@@ -72,7 +72,7 @@ Show_max: 0
 - Title: Identificar Tierra
   Image: ../images/electric-simbolo-tierra.png
   Image_width: 180
-  Cloze: Este componente se llama {tierra}.
+  Cloze: Este componente se llama conexión a {tierra}.
 
 - Title: Identificar Diodo
   Image: ../images/electric-simbolo-diodo.png
@@ -87,7 +87,7 @@ Show_max: 0
 - Title: Identificar Pulsador n.c.
   Image: ../images/electric-simbolo-pulsador-nc.png
   Image_width: 180
-  Cloze: Este componente se llama {pulsador} normalmente cerrado.
+  Cloze: Este componente se llama {pulsador} normalmente {cerrado}.
 
 - Title: Identificar Voltímetro
   Image: ../images/electric-simbolo-voltimetro.png
@@ -107,7 +107,7 @@ Show_max: 0
 - Title: Identificar Plano de masa
   Image: ../images/electric-simbolo-masa.png
   Image_width: 180
-  Cloze: Este componente se llama plano de {masa}.
+  Cloze: Este componente se llama conexión a {masa}.
 
 - Title: Identificar Transistor NPN
   Image: ../images/electric-simbolo-npn.png
