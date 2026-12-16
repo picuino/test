@@ -1,0 +1,1736 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+
+  <question type="category">
+    <category> <text>$course$/top/Electrónica analógica/es-electronic-diodes-2</text> </category>
+    <info format="html"> <text></text> </info>
+    <idnumber></idnumber>
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>1</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué utilidad tienen los diodos rectificadores cuando se emplean como diodos limitadores?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Limitar la corriente o la tensión para evitar daños en los circuitos.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumentar la tensión de alimentación para mejorar el funcionamiento.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Transformar las señales eléctricas alternas en señales digitales.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantener constante la corriente en cualquier componente del circuito.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>2</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué una bobina puede generar un pico de tensión cuando se abre el circuito en el que se encuentra?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque transforma la energía magnética almacenada en un pico de tensión.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque necesita aumentar la corriente para mantener su campo magnético.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque convierte la tensión continua de alimentación en tensión alterna.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque aumenta automáticamente la resistencia eléctrica del circuito.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>3</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué función desempeña un diodo de rueda libre conectado en paralelo con una bobina?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Proporcionar un camino para que circule la corriente de la bobina al desconectarla, hasta desaparecer.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Impedir que la corriente circule por la bobina cuando se cierra el interruptor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumentar la energía magnética almacenada mientras la bobina está desconectada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantener constante la tensión de alimentación mientras funciona la bobina.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>4</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué consecuencia puede tener el pico de tensión producido al desconectar una bobina sin protección?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Puede dañar o quemar otros componentes electrónicos del circuito.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Puede reducir permanentemente la resistencia de todos los componentes.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Puede transformar la corriente continua en una señal de frecuencia constante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Puede impedir que la bobina almacene energía durante su funcionamiento.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>5</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿En qué tipo de componentes resulta especialmente útil instalar un diodo de rueda libre?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>En componentes que contienen bobinas, como motores y relés.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>En componentes que almacenan energía exclusivamente en condensadores.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>En resistencias que necesitan mantener constante su temperatura.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>En interruptores que funcionan sin circulación de corriente eléctrica.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>6</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué relación existe entre el funcionamiento de un relé y el de un motor de corriente continua respecto al diodo de rueda libre?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Ambos contienen bobinas y pueden generar picos de tensión al desconectarse.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ambos necesitan un diodo para aumentar la tensión durante su funcionamiento.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ambos utilizan el diodo para convertir su movimiento en corriente continua.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ambos generan picos de tensión únicamente cuando se conectan a una pila.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>7</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Dónde debe conectarse el diodo de rueda libre para proteger una bobina?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>En paralelo con la bobina.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>En serie con la bobina.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>En paralelo con la fuente de alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>En serie con el interruptor y la resistencia.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>08</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué ocurre con la corriente de una bobina después de desconectar su alimentación cuando dispone de un diodo de rueda libre?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Continúa circulando por el camino proporcionado por el diodo hasta reducirse a cero.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Desaparece instantáneamente porque el diodo interrumpe su circulación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumenta progresivamente porque el diodo devuelve energía a la alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Cambia de sentido continuamente hasta que se vuelve estable.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>09</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cuál es la finalidad principal del diodo limitador de entrada?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Recortar la tensión de entrada para proteger circuitos electrónicos sensibles.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumentar la tensión de entrada para evitar pérdidas de señal.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantener constante la corriente de alimentación de cualquier circuito.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Transformar las descargas electrostáticas en señales de salida útiles.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>10</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿En torno a qué valor de tensión recorta la señal un diodo rectificador funcionando como limitador de entrada?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>0,65 voltios.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>2,0 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>5,6 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>12 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>11</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué un diodo rectificador puede limitar la tensión de entrada aproximadamente a 0,65 voltios?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque ese es el valor aproximado de su tensión umbral de conducción.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque ese es el valor máximo de tensión que puede soportar en inversa.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque su resistencia aumenta cuando la tensión alcanza ese valor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque transforma cualquier tensión superior en corriente alterna.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>12</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué tipo de problema pretende evitar principalmente el diodo limitador de entrada?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Los daños provocados por sobretensiones, como las descargas electrostáticas.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Las pérdidas de energía producidas por el calentamiento de las resistencias.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Las variaciones de frecuencia producidas por los motores eléctricos.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Las interrupciones de corriente provocadas por los condensadores.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>13</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué diferencia fundamental existe entre el comportamiento de un diodo rectificador y el de un diodo zener cuando están polarizados en inversa?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>El zener puede conducir cuando la tensión inversa supera su tensión de ruptura.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El rectificador conduce normalmente cuando la tensión inversa supera 0,65 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El zener bloquea siempre la corriente, independientemente de la tensión inversa.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El rectificador conduce en inversa cuando alcanza una tensión de ruptura de 2 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>14</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué se entiende por tensión de ruptura de un diodo zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La tensión inversa a partir de la cual el diodo comienza a conducir corriente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión directa necesaria para que el diodo deje de conducir corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión máxima de alimentación que puede recibir cualquier circuito electrónico.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión a partir de la cual el diodo transforma corriente continua en alterna.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>15</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿En qué intervalo se encuentra habitualmente la tensión de ruptura de los diodos zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Entre 2 y 6 voltios.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Entre 0,1 y 0,65 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Entre 6 y 12 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Entre 12 y 24 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>16</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué ocurre cuando un diodo zener está polarizado directamente y la tensión supera su umbral de conducción?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Conduce corriente como un diodo rectificador convencional.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Bloquea la corriente hasta alcanzar su tensión de ruptura inversa.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantiene una tensión de salida igual a su tensión de ruptura.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Conduce únicamente cuando la tensión directa supera los 6 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>17</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué valor de tensión de conducción directa se utiliza como referencia para el diodo zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Aproximadamente 0,65 voltios.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aproximadamente 2 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aproximadamente 5,6 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aproximadamente 6 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>18</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué diferencia existe entre el efecto zener y el efecto avalancha?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Son fenómenos diferentes, aunque ambos permiten a un diodo conducir con una tensión inversa determinada.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Son el mismo fenómeno y únicamente cambia el nombre según el fabricante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El efecto zener aparece en polarización directa y el de avalancha en polarización directa también.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El efecto avalancha impide conducir corriente cuando se supera la tensión de ruptura.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>19</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué algunos diodos de avalancha pueden aparecer comercialmente denominados como diodos zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque ambos tipos realizan la misma función de conducir a una tensión inversa concreta.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque ambos utilizan exactamente el mismo fenómeno físico de conducción.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque los diodos de avalancha solo funcionan con tensiones inferiores a 0,65 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque los diodos zener no pueden conducir cuando están polarizados en inversa.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>20</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué característica permite utilizar un diodo zener para construir un circuito limitador de tensión?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Su capacidad para conducir en inversa al alcanzar una tensión de ruptura determinada.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Su capacidad para bloquear la corriente cuando la tensión inversa aumenta.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Su capacidad para transformar una tensión variable en una corriente alterna.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Su capacidad para aumentar la tensión de entrada hasta un valor predeterminado.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>21</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Para qué se utilizan las referencias de tensión construidas con diodos zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Para disponer de una tensión de referencia precisa en determinados circuitos electrónicos.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Para conseguir que cualquier circuito funcione sin necesidad de alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Para aumentar la corriente de salida sin modificar la tensión de alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Para transformar las variaciones de tensión en cambios de frecuencia.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>22</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué finalidad tiene el circuito de referencia de tensión construido con un diodo zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Reducir una tensión de entrada variable a una tensión de salida prácticamente fija.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Convertir una tensión de entrada fija en una tensión de salida variable.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumentar progresivamente la tensión de entrada hasta alcanzar la ruptura.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Transformar una tensión continua en una señal alterna de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>23</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué las fuentes fijas de tensión utilizadas en la práctica suelen incorporar circuitos más elaborados que el esquema sencillo con un diodo zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque permiten obtener una regulación de tensión más precisa.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque los diodos zener no pueden reducir tensiones de entrada variables.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque los circuitos sencillos no permiten que circule corriente eléctrica.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque necesitan transformar la tensión continua en tensión alterna.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>24</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué relación existe entre la tensión de ruptura de un diodo zener y el valor de tensión que puede limitar?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La tensión de ruptura determina el valor de referencia del límite de tensión en inversa.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión de ruptura determina exclusivamente la corriente máxima de la fuente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión de ruptura establece el valor de resistencia de todos los componentes.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión de ruptura determina la frecuencia de funcionamiento del circuito.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>25</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué elementos forman parte de un circuito sencillo de alimentación lineal regulada?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Un rectificador de onda completa, un condensador de filtro y un regulador basado en zener y transistor NPN.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un rectificador de media onda, una bobina y un regulador basado exclusivamente en resistencias.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un diodo de rueda libre, un motor y un condensador conectado en paralelo con la alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un puente de transistores, un relé y un regulador basado exclusivamente en diodos rectificadores.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>26</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué diferencia general existe entre la aplicación del diodo de rueda libre y la del diodo zener?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>El primero protege frente a picos de tensión de bobinas y el segundo permite limitar tensiones mediante su ruptura inversa.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El primero regula tensiones de salida y el segundo evita que circule corriente por las bobinas.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El primero transforma tensión alterna y el segundo transforma tensión continua.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El primero mantiene una referencia de tensión y el segundo elimina las descargas electrostáticas mediante una bobina.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>27</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En un circuito con un relé, se desconecta la alimentación de la bobina y aparece un pico de tensión. ¿Qué modificación permite reducir el riesgo de dañar otros componentes?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Conectar un diodo de rueda libre en paralelo con la bobina.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Conectar un diodo de rueda libre en serie con la bobina.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Sustituir el relé por una resistencia conectada en paralelo con la alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Conectar un diodo zener en serie con el interruptor sin modificar la bobina.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>28</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un motor de corriente continua contiene una bobina y se desconecta mediante un interruptor. ¿Qué comportamiento se espera si se instala correctamente un diodo de rueda libre?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La corriente de la bobina seguirá circulando por el diodo hasta reducirse a cero.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de la bobina desaparecerá instantáneamente al abrir el interruptor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión de alimentación aumentará para compensar la energía almacenada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de la bobina cambiará de sentido y permanecerá constante indefinidamente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>29</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Una entrada electrónica sensible puede resultar dañada por una descarga electrostática. ¿Qué solución corresponde al circuito limitador?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Utilizar dos diodos rectificadores que recorten la tensión de entrada alrededor de 0,65 voltios.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Utilizar un diodo rectificador que mantenga la tensión de entrada alrededor de 5,6 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Utilizar un diodo de rueda libre conectado en serie con la entrada electrónica.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Utilizar una bobina que almacene la energía de la descarga y aumente su duración.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>30</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un diodo zener tiene una tensión de ruptura de 5,6 voltios. En una simulación se aplica una tensión inversa que alcanza ese valor. ¿Qué comportamiento debe observarse?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>El diodo comienza a conducir corriente en sentido inverso.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El diodo continúa bloqueando la corriente hasta alcanzar 12 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El diodo comienza a conducir únicamente si la tensión cambia de sentido.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El diodo deja de conducir porque ha alcanzado su umbral directo.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>31</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Se comparan dos diodos zener: uno tiene una tensión de ruptura de 2 voltios y otro de 5,6 voltios. ¿Qué diferencia se espera al utilizarlos como limitadores inversos?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>El primero comienza a conducir a una tensión inversa menor que el segundo.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El primero necesita una tensión inversa mayor para comenzar a conducir.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ambos comienzan a conducir a 0,65 voltios porque tienen el mismo tipo de unión.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ambos necesitan alcanzar 6 voltios para empezar a conducir en sentido inverso.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>32</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En una simulación, un diodo zener conduce cuando recibe una tensión positiva superior a 0,65 voltios y también cuando recibe una tensión negativa que alcanza -5,6 voltios. ¿Qué conclusión es correcta?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Se comporta como un diodo rectificador en directa y presenta ruptura a 5,6 voltios en inversa.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se comporta como un diodo rectificador en ambos sentidos con un umbral de 0,65 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Solo conduce cuando la tensión es positiva y supera los 5,6 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Solo conduce cuando la tensión es negativa y alcanza los 0,65 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>33</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Se desea construir un circuito que limite una tensión inversa a un valor próximo a 5,6 voltios. ¿Qué componente resulta más adecuado?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Un diodo zener con una tensión de ruptura de 5,6 voltios.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un diodo rectificador convencional con una tensión umbral de 0,65 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un diodo de rueda libre conectado en serie con la alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un transistor NPN utilizado sin ningún componente de regulación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>34</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Se necesita obtener una tensión de salida relativamente fija a partir de una tensión de entrada variable. ¿Qué solución es la más adecuada?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Utilizar un circuito de referencia de tensión basado en un diodo zener.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Utilizar un diodo de rueda libre conectado en paralelo con una resistencia.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Utilizar un diodo rectificador convencional para elevar la tensión de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Utilizar una bobina para transformar las variaciones de entrada en una tensión constante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>35</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un circuito utiliza un diodo zener cuya tensión de ruptura es de 5,6 voltios. Se quiere limitar una alimentación de 12 voltios a ese valor. ¿Qué elemento se debe calcular?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La resistencia de polarización del diodo zener.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión umbral de conducción directa del diodo zener.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La frecuencia de funcionamiento del rectificador de onda completa.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La capacidad del condensador de filtro para modificar la ruptura del diodo.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>36</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un técnico debe proteger dos partes diferentes de un circuito: una entrada electrónica sensible a sobretensiones y una bobina de un motor que genera picos al desconectarse. ¿Qué combinación de soluciones debe escoger?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Un diodo limitador de entrada para la parte sensible y un diodo de rueda libre en paralelo con la bobina.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un diodo de rueda libre para la entrada sensible y un diodo limitador en serie con la bobina.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un diodo zener para eliminar la energía magnética y una resistencia para recortar la descarga electrostática.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un diodo rectificador en serie con la entrada y un zener en paralelo con el interruptor del motor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>37</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En el circuito de la figura ¿qué diodo de rueda libre está bien conectado?</p> 
+         <p><img src="@@PLUGINFILE@@/362072fcc76d63007a89.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="640"></p>
+         ]]></text>
+      <file name="362072fcc76d63007a89.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>El circuito A es correcto y el circuito B es incorrecto.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El circuito A es incorrecto y el circuito B es correcto.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Tanto el circuito A como el circuito B son ambos correctos.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ninguno de los dos circuitos va a funcionar correctamente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>38</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué representa el circuito de la figura?</p> 
+         <p><img src="@@PLUGINFILE@@/80901a9307a0faab620d.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="320"></p>
+         ]]></text>
+      <file name="80901a9307a0faab620d.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Un circuito limitador de tensión de entrada.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un circuito de rueda libre para limitar las corrientes de las bobinas.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un circuito rectificador de media onda.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Este esquema no representa un circuito útil.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>39</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué representa el circuito de la figura?</p> 
+         <p><img src="@@PLUGINFILE@@/8906f4af18ff083b3e05.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="320"></p>
+         ]]></text>
+      <file name="8906f4af18ff083b3e05.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Un circuito con diodo de rueda libre en la bobina del relé.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un circuito con diodo limitador de la tensión de entrada en la bobina del relé.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un circuito con diodo de rueda libre en la bobina del relé, con el diodo mal conectado.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Un circuito elevador de tensión basado en un relé y en un diodo rectificador.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+</quiz>

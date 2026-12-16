@@ -1241,12 +1241,12 @@
 
 
   <question type="multichoice">
-    <name> <text>¿Cuál NO se corresponde con la corriente continua?</text> </name>
+    <name> <text>¿Cuál se corresponde con la corriente alterna?</text> </name>
     <questiontext format="html">
       <text><![CDATA[
          <!-- Copyright © 2021 por Tucho Méndez -->
          <!-- Licencia Creative Commons CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/deed.es -->
-         <p>¿Cuál NO se corresponde con la corriente continua?</p>
+         <p>¿Cuál se corresponde con la corriente alterna?</p>
          ]]></text>
     </questiontext>
     <generalfeedback format="html"> <text></text> </generalfeedback>
@@ -1285,12 +1285,12 @@
 
 
   <question type="multichoice">
-    <name> <text>¿Cuál NO se corresponde con la corriente alterna?</text> </name>
+    <name> <text>¿Cuál se corresponde con la corriente continua?</text> </name>
     <questiontext format="html">
       <text><![CDATA[
          <!-- Copyright © 2021 por Tucho Méndez -->
          <!-- Licencia Creative Commons CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/deed.es -->
-         <p>¿Cuál NO se corresponde con la corriente alterna?</p>
+         <p>¿Cuál se corresponde con la corriente continua?</p>
          ]]></text>
     </questiontext>
     <generalfeedback format="html"> <text></text> </generalfeedback>
@@ -1417,12 +1417,12 @@
 
 
   <question type="multichoice">
-    <name> <text>¿Cuál NO se corresponde con la corriente alterna?</text> </name>
+    <name> <text>¿Cuál se corresponde con la corriente continua?</text> </name>
     <questiontext format="html">
       <text><![CDATA[
          <!-- Copyright © 2021 por Tucho Méndez -->
          <!-- Licencia Creative Commons CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/deed.es -->
-         <p>¿Cuál NO se corresponde con la corriente alterna?</p>
+         <p>¿Cuál se corresponde con la corriente continua?</p>
          ]]></text>
     </questiontext>
     <generalfeedback format="html"> <text></text> </generalfeedback>
@@ -1438,8 +1438,13 @@
     <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
     <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
     <answer fraction="100" format="html">
-       <text>Solemos manejar voltajes menores que con la corriente continua</text>
+       <text>Podemos obtenerla gracias a un cargador de smartphone</text>
        <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Solemos manejar voltajes menores que con la corriente alterna</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
     </answer>
     
     <answer fraction="-33.333333333333336" format="html">
@@ -1452,21 +1457,16 @@
        <feedback format="html"> <text>Incorrecto.</text> </feedback> 
     </answer>
     
-    <answer fraction="-33.333333333333336" format="html">
-       <text>Podemos obtenerla a partir de corriente continua gracias a un adaptador</text>
-       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
-    </answer>
-    
   </question>
 
 
   <question type="multichoice">
-    <name> <text>¿Cuál NO se corresponde con la corriente continua?</text> </name>
+    <name> <text>¿Cuál se corresponde con la corriente alterna?</text> </name>
     <questiontext format="html">
       <text><![CDATA[
          <!-- Copyright © 2021 por Tucho Méndez -->
          <!-- Licencia Creative Commons CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/deed.es -->
-         <p>¿Cuál NO se corresponde con la corriente continua?</p>
+         <p>¿Cuál se corresponde con la corriente alterna?</p>
          ]]></text>
     </questiontext>
     <generalfeedback format="html"> <text></text> </generalfeedback>

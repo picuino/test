@@ -494,7 +494,13 @@ https://creativecommons.org/licenses/by-sa/4.0/deed.es
 ![](images/thumbs/mecan-pandeo-01.png)
 
 
-
+![](images/thumbs/electronic-diode-limitador-01.png)
+![](images/thumbs/electronic-diode-limitador-02.png)
+![](images/thumbs/electronic-diode-limitador-03.png)
+![](images/thumbs/electronic-diode-wave-01.png)
+![](images/thumbs/electronic-diode-wave-02.png)
+![](images/thumbs/electronic-diode-wave-03.png)
+![](images/thumbs/electronic-diode-wave-04.png)
 
 
 Las siguientes imágenes creadas por Tucho Méndez y que se pueden encontrar 

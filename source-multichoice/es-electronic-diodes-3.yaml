@@ -1,0 +1,428 @@
+﻿
+Category: Electrónica analógica
+Title: El diodo LED
+Copyright: 2026 por Carlos Félix Pardo Martín
+License: Creative Commons Attribution-ShareAlike 4.0
+License_link: https://creativecommons.org/licenses/by-sa/4.0/deed.es
+Source_link: ../es/electronic-diodo-led.html
+Show_max: 0
+
+---
+
+#
+# El diodo led
+#
+
+- Title: 01
+  Question: ¿Qué significa la denominación LED y qué característica
+            define a este componente?
+  Choices:
+    - Diodo emisor de luz, capaz de transformar energía eléctrica en luz.
+    - Diodo electrónico luminoso, capaz de transformar luz en
+      electricidad.
+    - Dispositivo emisor de luz, diseñado para almacenar energía
+      eléctrica.
+    - Diodo de elevada duración, utilizado para regular la tensión
+      eléctrica.
+
+
+- Title: 02
+  Question: ¿Qué diferencia fundamental existe entre un LED y otros
+            componentes electrónicos que no emiten luz?
+  Choices:
+    - El LED emite luz cuando funciona, además de conducir corriente
+      eléctrica.
+    - El LED transforma la corriente continua en corriente alterna.
+    - El LED almacena energía eléctrica para liberarla posteriormente en
+      forma de luz.
+    - El LED aumenta la tensión eléctrica antes de alimentar otros
+      componentes.
+    
+
+- Title: 03
+  Question: ¿Qué relación existe entre los diferentes colores de los LED
+            y sus posibles aplicaciones?
+  Choices:
+    - Existen LED de distintos colores, incluidos los infrarrojos y
+      ultravioletas, con aplicaciones diferentes.
+    - Cada color de LED corresponde a una tensión de alimentación
+      universal.
+    - Los LED únicamente pueden emitir luz dentro del espectro visible.
+    - Los LED infrarrojos y ultravioletas se utilizan exclusivamente para
+      iluminación doméstica.
+    
+
+- Title: 04
+  Question: ¿Por qué se utilizan LED de diferentes colores en los
+            semáforos y en los indicadores de los aparatos electrónicos?
+  Choices:
+    - Porque permiten transmitir información visual mediante señales
+      luminosas diferenciadas.
+    - Porque cada color permite alimentar un circuito con una tensión
+      diferente.
+    - Porque los LED de distintos colores funcionan sin necesidad de
+      alimentación eléctrica.
+    - Porque el color determina la cantidad de corriente que puede
+      circular por cualquier circuito.
+    
+
+- Title: 05
+  Question: ¿Qué ventaja ha favorecido la sustitución de las lámparas
+            tradicionales de filamento por LED blancos?
+  Choices:
+    - Su mayor eficiencia permite obtener iluminación con un mejor
+      aprovechamiento de la energía.
+    - Su funcionamiento no requiere corriente eléctrica cuando reciben
+      luz ambiental.
+    - Su tensión de funcionamiento siempre coincide con la tensión de 
+      alimentación.
+    - Su capacidad para aumentar automáticamente la tensión de cualquier
+      circuito.
+    
+
+- Title: 06
+  Question: ¿Qué indica que la tecnología LED continúa evolucionando?
+  Choices:
+    - Su desarrollo ha permitido nuevas aplicaciones, como las pantallas
+      OLED.
+    - Su evolución ha eliminado la necesidad de utilizar resistencias en
+      los circuitos.
+    - Su desarrollo ha permitido que todos los LED funcionen con la misma
+      tensión.
+    - Su evolución ha hecho posible sustituir cualquier componente
+      electrónico por un LED.
+    
+
+- Title: 07
+  Question: ¿Qué característica de funcionamiento de los LED obliga a
+            prestar atención a la tensión aplicada?
+  Choices:
+    - Tienen una tensión de funcionamiento determinada que no debe
+      sobrepasarse.
+    - Necesitan recibir siempre una tensión superior a la de alimentación.
+    - Su tensión de funcionamiento aumenta automáticamente con la
+      corriente.
+    - Admiten cualquier tensión siempre que se conecten en serie.
+    
+
+- Title: 08
+  Question: ¿Por qué se conecta una resistencia en serie con un LED?
+  Choices:
+    - Para limitar la corriente que circula por el LED y evitar que se
+      queme.
+    - Para aumentar la corriente que recibe el LED y mejorar su
+      iluminación.
+    - Para mantener constante la tensión de alimentación de todo el
+      circuito.
+    - Para transformar la corriente continua en una señal luminosa
+      intermitente.
+    
+
+- Title: 09
+  Question: ¿Qué significa que una resistencia esté conectada en serie
+            con un LED?
+  Choices:
+    - Que ambos componentes están conectados en una misma trayectoria
+      de corriente.
+    - Que la resistencia está conectada en paralelo con los terminales
+      del LED.
+    - Que la resistencia está situada fuera del circuito de alimentación.
+    - Que el LED y la resistencia reciben corrientes eléctricas
+      independientes.
+    
+
+- Title: 10
+  Question: ¿Qué relación existe entre la tensión de alimentación y la
+            tensión de funcionamiento del LED en el cálculo de su
+            resistencia?
+  Choices:
+    - La resistencia debe absorber la diferencia entre ambas tensiones.
+    - La resistencia debe proporcionar una tensión igual a la suma de
+      ambas.
+    - La resistencia debe reducir la tensión de alimentación hasta cero
+      voltios.
+    - La resistencia debe aumentar la tensión de funcionamiento del LED.
+    
+
+- Title: 11
+  Question: ¿Qué representa la variable Vcc en la fórmula de cálculo de
+            la resistencia de polarización?
+  Choices:
+    - La tensión de alimentación del circuito, expresada en voltios.
+    - La tensión de funcionamiento del LED, expresada en voltios.
+    - La corriente que atraviesa el LED, expresada en amperios.
+    - La resistencia que limita la corriente, expresada en ohmios.
+    
+
+- Title: 12
+  Question: ¿Qué representa la variable V_led en la fórmula de
+            polarización de un LED?
+  Choices:
+    - La tensión de funcionamiento propia del diodo LED.
+    - La tensión total suministrada por la fuente de alimentación.
+    - La tensión que aparece exclusivamente en la resistencia.
+    - La intensidad de corriente que atraviesa el diodo LED.
+    
+
+- Title: 13
+  Question: ¿Qué magnitud representa I_led en la fórmula utilizada para
+            calcular la resistencia de polarización?
+  Choices:
+    - La corriente de funcionamiento del LED, medida en amperios.
+    - La tensión de funcionamiento del LED, medida en voltios.
+    - La resistencia eléctrica del LED, medida en ohmios.
+    - La potencia luminosa del LED, medida en vatios.
+    
+
+- Title: 14
+  Question: ¿Qué expresión matemática permite calcular la resistencia
+            necesaria para polarizar correctamente un LED?
+  Choices:
+    - R = (Vcc - V_led) / I_led
+    - R = (Vcc + V_led) / I_led
+    - R = I_led / (Vcc - V_led)
+    - R = Vcc / (V_led · I_led)
+    
+
+- Title: 15
+  Question: ¿Por qué es necesario expresar la corriente del LED en
+            amperios antes de utilizar la fórmula de cálculo de la
+            resistencia?
+  Choices:
+    - Porque la fórmula utiliza unidades del Sistema Internacional y la
+      resistencia se obtiene en ohmios.
+    - Porque los amperios representan la tensión que debe absorber la
+      resistencia.
+    - Porque la corriente expresada en miliamperios no permite calcular
+      una resistencia.
+    - Porque la conversión a amperios modifica la tensión de
+      funcionamiento del LED.
+    
+
+- Title: 16
+  Question: ¿Qué relación existe entre el valor de la resistencia y la
+            corriente de funcionamiento deseada cuando las tensiones
+            permanecen constantes?
+  Choices:
+    - Una resistencia mayor corresponde a una corriente menor.
+    - Una resistencia mayor corresponde a una corriente mayor.
+    - La resistencia no influye en la corriente de funcionamiento.
+    - La corriente disminuye cuando la resistencia se aproxima a cero.
+    
+
+- Title: 17
+  Question: Si aumenta la tensión de alimentación y se mantienen
+            constantes la tensión y la corriente de funcionamiento del
+            LED, ¿qué sucede con la resistencia necesaria?
+  Choices:
+    - Debe aumentar para compensar la mayor diferencia de tensión.
+    - Debe disminuir para permitir que circule la misma corriente.
+    - Debe permanecer constante porque depende únicamente del LED.
+    - Debe reducirse a cero para evitar que el LED se queme.
+    
+
+- Title: 18
+  Question: ¿Qué efecto tendría utilizar una resistencia inferior a la
+            calculada manteniendo la misma alimentación y el mismo LED?
+  Choices:
+    - Circularía más corriente de la prevista y podría dañarse el LED.
+    - Circularía menos corriente y el LED tendría una mayor protección.
+    - La tensión de alimentación disminuiría hasta igualarse con la del
+      LED.
+    - El LED mantendría exactamente la corriente prevista por su tensión
+      de trabajo.
+    
+
+- Title: 19
+  Question: En el ejemplo de la linterna, ¿por qué se utilizan tres
+            pilas de 1,5 voltios conectadas en serie?
+  Choices:
+    - Para obtener una tensión total de alimentación de 4,5 voltios.
+    - Para obtener una tensión total de alimentación de 3,0 voltios.
+    - Para conseguir una tensión total de alimentación de 1,5 voltios.
+    - Para conseguir una tensión total de alimentación de 6,0 voltios.
+    
+
+- Title: 20
+  Question: En el ejemplo de la linterna con tres pilas de 1,5 voltios,
+            ¿qué función desempeña la resistencia de 30 ohmios?
+  Choices:
+    - Limitar la corriente del LED blanco de 3 voltios a 50 miliamperios.
+    - Elevar la tensión de las pilas hasta los 3 voltios del LED.
+    - Mantener la corriente del LED en 3 miliamperios.
+    - Reducir la tensión de alimentación hasta 1,5 voltios.
+    
+
+- Title: 21
+  Question: ¿Qué información permite determinar si una resistencia es
+            adecuada para un LED concreto?
+  Choices:
+    - La tensión de alimentación, la tensión de trabajo y la corriente
+      del LED.
+    - El color del LED, su tamaño y el número de terminales.
+    - La tensión de alimentación, el diámetro del LED y su color.
+    - La corriente del LED, su tamaño y la potencia luminosa.
+    
+
+- Title: 23
+  Question: En el ejemplo del LED blanco de una pantalla de teléfono,
+            ¿por qué se obtiene una resistencia pequeña de solo 4 ohmios?
+  Choices:
+    - Porque la diferencia entre la alimentación y la tensión del LED es
+      pequeña y la corriente es elevada.
+    - Porque la tensión de alimentación es inferior a la tensión de
+      funcionamiento del LED.
+    - Porque el LED necesita una corriente muy pequeña para funcionar
+      correctamente.
+    - Porque la resistencia no necesita limitar la corriente cuando se
+      alimenta con una batería.
+    
+
+- Title: 24
+  Question: ¿Qué diferencia existe entre la tensión de alimentación y
+            la tensión de trabajo de un LED?
+  Choices:
+    - La primera procede de la fuente de tensión y la segunda es la
+      tensión necesaria para el funcionamiento del LED.
+    - La primera corresponde a la resistencia y la segunda corresponde
+      a la corriente del circuito.
+    - La primera depende del color del LED y la segunda depende del
+      número de pilas.
+    - La primera es siempre inferior a la segunda cuando se utiliza una
+      resistencia en serie.
+    
+
+- Title: 25
+  Question: ¿Qué precaución se debe tener al introducir valores numéricos
+            en el simulador de circuitos en los ejercicios?
+  Choices:
+    - Utilizar un punto como separador decimal en lugar de una coma.
+    - Utilizar una coma como separador decimal en lugar de un punto.
+    - Expresar todas las tensiones directamente en miliamperios.
+    - Introducir los valores de corriente siempre en miliamperios.
+    
+
+- Title: 26
+  Question: Se conecta un LED rojo de un ratón, con una tensión de
+            trabajo de 1,8 V y una corriente de 16 mA, a una alimentación
+            de 5 V. ¿Qué resistencia de polarización se necesita?
+  Choices:
+    - 200 ohmios.
+    - 180 ohmios.
+    - 250 ohmios.
+    - 320 ohmios.
+    
+
+- Title: 27
+  Question: Un LED tiene una tensión de funcionamiento de 2 V y necesita
+            una corriente de 20 mA. Si se conecta a una fuente de 6 V,
+            ¿qué resistencia debe utilizarse?
+  Choices:
+    - 200 ohmios.
+    - 100 ohmios.
+    - 300 ohmios.
+    - 400 ohmios.
+    
+
+- Title: 28
+  Question: Se desea alimentar un LED que trabaja a 3 V y necesita 50 mA
+            utilizando una fuente de 5 V. ¿Cuál es la resistencia
+            adecuada?
+  Choices:
+    - 40 ohmios.
+    - 30 ohmios.
+    - 50 ohmios.
+    - 100 ohmios.
+    
+
+- Title: 29
+  Question: Un técnico sustituye un LED por otro que necesita una tensión
+            de funcionamiento mayor, pero mantiene la misma alimentación
+            y la misma corriente deseada. ¿Cómo debe modificar la
+            resistencia?
+  Choices:
+    - Debe reducir su valor para compensar la menor tensión disponible en
+      ella.
+    - Debe aumentar su valor para compensar la mayor tensión del nuevo
+      LED.
+    - Debe mantener el mismo valor porque ambos LED funcionan con la
+      misma corriente.
+    - Debe eliminar la resistencia porque el nuevo LED necesita más
+      tensión.
+    
+
+- Title: 30
+  Question: Un piloto de automóvil utiliza dos LED blancos conectados en
+            serie. Cada uno necesita 3 V y 20 mA. Si la alimentación es de 12 V, ¿qué resistencia debe instalarse?
+  Choices:
+    - 300 ohmios.
+    - 150 ohmios.
+    - 450 ohmios.
+    - 600 ohmios.
+    
+
+- Title: 31
+  Question: Se quiere construir una linterna con una alimentación de 9 V
+            y un LED que funciona a 3 V con una corriente de 30 mA. ¿Qué
+            resistencia permite limitar correctamente la corriente?
+  Choices:
+    - 200 ohmios.
+    - 100 ohmios.
+    - 300 ohmios.
+    - 400 ohmios.
+    
+
+- Title: 32
+  Question: En un circuito, un LED necesita 2,2 V y 10 mA, y se alimenta
+            mediante una fuente de 5 V. Un alumno instala una resistencia
+            de 140 ohmios. ¿Qué corriente circulará aproximadamente por
+            el circuito?
+  Choices:
+    - 20 miliamperios.
+    - 10 miliamperios.
+    - 15 miliamperios.
+    - 25 miliamperios.
+    
+
+- Title: 33
+  Question: Un alumno calcula correctamente una resistencia para un LED
+            de 3 V y 20 mA alimentado a 9 V. Posteriormente cambia la
+            fuente por otra de 12 V, pero conserva la resistencia
+            inicial. ¿Qué consecuencia tendrá?
+  Choices:
+    - Circulará más corriente de la prevista y el LED podría dañarse.
+    - Circulará menos corriente y el LED tendrá una iluminación más débil.
+    - La corriente permanecerá constante porque el LED determina su
+      propio consumo.
+    - El LED dejará de emitir luz porque aumentará su tensión de
+      funcionamiento.
+    
+
+- Title: 34
+  Question: >
+      Se necesita diseñar un circuito con un LED de 2 V que
+      funcione a 15 mA. Se dispone de una fuente de alimentación de 8 V y
+      de cuatro resistencias: 200 Ω, 300 Ω, 400 Ω y 500 Ω. ¿Cuál es la
+      más adecuada?
+  Choices:
+    - 400 ohmios.
+    - 200 ohmios.
+    - 300 ohmios.
+    - 500 ohmios.
+    
+
+- Title: 35
+  Question: Un estudiante debe comprobar mediante el simulador si la
+            resistencia calculada para un LED es correcta.
+            ¿Qué procedimiento permite realizar una comprobación
+            coherente con los ejercicios propuestos?
+  Choices:
+    - Configurar la tensión de funcionamiento y la corriente del LED,
+      montar el circuito y comprobar el resultado.
+    - Modificar únicamente la tensión de alimentación y comprobar si el
+      LED emite luz.
+    - Cambiar el color del LED y mantener sus parámetros sin comprobar el
+      circuito.
+    - Eliminar la resistencia y comprobar si el LED alcanza la corriente
+      calculada.
+

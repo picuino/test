@@ -1,0 +1,475 @@
+﻿
+Category: Electrónica analógica
+Title: El diodo y el diodo rectificador
+Copyright: 2026 por Carlos Félix Pardo Martín
+License: Creative Commons Attribution-ShareAlike 4.0
+License_link: https://creativecommons.org/licenses/by-sa/4.0/deed.es
+Source_link: ../es/electronic-diodo-rectificador.html
+Show_max: 0
+
+---
+
+#
+# El diodo semiconductor
+#
+
+- Title: 01
+  Question: ¿Cuál es la función principal de un diodo semiconductor?
+  Choices:
+    - Permitir el paso de corriente eléctrica en un sentido y bloquearla
+      en el contrario.
+    - Permitir el paso de corriente eléctrica en ambos sentidos por igual.
+    - Transformar corriente continua en corriente alterna.
+    - Aumentar la tensión eléctrica de un circuito por encima de la
+      tensión umbral del diodo.
+
+
+- Title: 02
+  Question: ¿Cuándo se encuentra un diodo polarizado directamente?
+  Choices:
+    - Cuando el ánodo está conectado a una tensión positiva y el cátodo
+      a una tensión negativa.
+    - Cuando el ánodo está conectado a una tensión negativa y el cátodo
+      a una tensión positiva.
+    - Cuando ambos terminales están conectados al mismo potencial.
+    - Cuando no existe tensión entre sus terminales.
+
+
+- Title: 03
+  Question: ¿Qué ocurre cuando un diodo está polarizado en inverso?
+  Choices:
+    - No conduce corriente eléctrica.
+    - Conduce corriente con mayor facilidad que en polarización directa.
+    - Aumenta automáticamente la tensión de salida.
+    - Se comporta como una resistencia de valor cero.
+
+
+- Title: 04
+  Question: ¿Cuáles son los dos terminales de un diodo semiconductor?
+  Choices:
+    - Ánodo y cátodo.
+    - Emisor y colector.
+    - Base y emisor.
+    - Fase y neutro.
+
+
+- Title: 05
+  Question: ¿En qué sentido circula la corriente convencional a través de
+            un diodo cuando conduce?
+  Choices:
+    - Desde el ánodo hacia el cátodo.
+    - Desde el cátodo hacia el ánodo.
+    - En ambos sentidos simultáneamente.
+    - Desde el centro del diodo hacia sus extremos.
+
+
+- Title: 06
+  Question: ¿Qué representa la tensión umbral de un diodo?
+  Choices:
+    - La tensión directa a partir de la cual la corriente comienza a
+      aumentar rápidamente.
+    - La tensión máxima que soporta cualquier diodo antes de romperse.
+    - La tensión que necesita el diodo para dejar de conducir.
+    - La tensión que existe entre el ánodo y el cátodo cuando no
+      hay corriente por el diodo.
+
+
+- Title: 07
+  Question: ¿Cuál es aproximadamente la tensión umbral de un diodo
+            rectificador convencional?
+  Choices:
+    - 0,65 V.
+    - 1,8 V.
+    - 3,2 V.
+    - 0,2 V.
+
+
+- Title: 08
+  Question: ¿Cuál es aproximadamente la tensión umbral de un diodo
+            rectificador Schottky?
+  Choices:
+    - 0,2 V.
+    - 0,65 V.
+    - 1,8 V.
+    - 3,2 V.
+
+
+- Title: 09
+  Question: ¿Cuál es aproximadamente la tensión umbral de un diodo
+            LED rojo?
+  Choices:
+    - 1,8 V.
+    - 0,2 V.
+    - 0,65 V.
+    - 3,2 V.
+
+
+- Title: 10
+  Question: ¿Cuál es aproximadamente la tensión umbral de un diodo
+            LED blanco?
+  Choices:
+    - 3,2 V.
+    - 1,8 V.
+    - 0,2 V.
+    - 0,65 V.
+
+
+- Title: 11
+  Question: Un diodo LED rojo y uno LED blanco tienen tensiones umbral
+            diferentes. ¿Cuál es la relación correcta?
+  Choices:
+    - El LED rojo tiene aproximadamente 1,8 V y el blanco 3,2 V.
+    - El LED rojo tiene aproximadamente 3,2 V y el blanco 1,8 V.
+    - Ambos tienen una tensión umbral de 0,65 V.
+    - Ambos tienen una tensión umbral de 0,2 V.
+
+
+- Title: 12
+  Question: ¿Qué característica especial presentan los diodos Schottky
+             respecto a su tensión umbral?
+  Choices:
+    - Pueden tener una tensión umbral mucho menor, aproximadamente 0,20 V.
+    - Tienen siempre una tensión umbral superior a 3,2 V.
+    - No necesitan tensión para conducir.
+    - Solo funcionan con polarización inversa.
+
+
+- Title: 13
+  Question: Si conectamos un diodo rectificador con una tensión positiva
+            de 1 V en polarización directa, ¿qué sucede?
+  Choices:
+    - Conduce corriente porque se supera su tensión umbral aproximada de 0,65 V.
+    - No conduce porque necesita al menos 3,2 V.
+    - Se encuentra polarizado en inverso.
+    - Se comporta como un circuito abierto porque la tensión es demasiado elevada.
+
+
+- Title: 14
+  Question: Si aplicamos una tensión de 0,4 V en polarización directa a
+            un diodo rectificador convencional, ¿qué podemos esperar?
+  Choices:
+    - Que la corriente sea muy pequeña, porque todavía no se ha alcanzado
+      la tensión umbral aproximada.
+    - Que conduzca una corriente muy elevada.
+    - Que funcione igual que un LED blanco.
+    - Que conduzca necesariamente en sentido inverso.
+
+
+- Title: 15
+  Question: ¿Qué ocurriría si conectásemos un diodo rectificador al revés
+            respecto a la polaridad de alimentación de un circuito?
+  Choices:
+    - Quedaría polarizado en inverso y bloquearía el paso de corriente.
+    - Conduciría más corriente que en polarización directa.
+    - Aumentaría automáticamente la tensión de alimentación.
+    - Transformaría la corriente alterna en corriente continua.
+
+
+- Title: 16
+  Question: En la gráfica característica de un diodo, ¿qué representan 
+            los ejes horizontal y vertical, respectivamente?
+  Choices:
+    - La tensión aplicada al diodo y la corriente que circula por él.
+    - La corriente del diodo y la resistencia del circuito.
+    - La potencia y la temperatura del diodo.
+    - La resistencia y la tensión de alimentación.
+
+
+- Title: 17
+  Question: En una gráfica de corriente frente a tensión de un diodo
+            rectificador, ¿qué sucede aproximadamente al superar los
+            0,65 V de tensión directa?
+  Choices:
+    - La corriente comienza a aumentar rápidamente.
+    - La corriente disminuye hasta hacerse cero.
+    - El diodo deja de conducir.
+    - La tensión se convierte automáticamente en negativa.
+
+
+- Title: 18
+  Question: Un circuito necesita un diodo que presente una caída de
+            tensión directa lo más pequeña posible. ¿Cuál sería la
+            opción más adecuada entre los diodos estudiados?
+  Choices:
+    - Un diodo Schottky.
+    - Un LED blanco.
+    - Un LED rojo.
+    - Un diodo rectificador convencional.
+
+
+#
+# El diodo rectificador
+#
+
+- Title: 19
+  Question: ¿Cuál es la función principal de un diodo rectificador?
+  Choices:
+    - Convertir corriente alterna en corriente continua.
+    - Convertir corriente continua en corriente alterna.
+    - Aumentar la frecuencia de una señal eléctrica.
+    - Reducir siempre la tensión de alimentación a cero.
+
+
+- Title: 20
+  Question: ¿Por qué se utilizan diodos rectificadores en las fuentes de
+            alimentación de los aparatos electrónicos?
+  Choices:
+    - Porque permiten transformar la corriente alterna de la red eléctrica
+      en corriente continua.
+    - Porque permiten almacenar energía eléctrica durante periodos cortos
+      de tiempo.
+    - Porque convierten la corriente continua en corriente alterna de
+      alta frecuencia.
+    - Porque sustituyen directamente a los transformadores.
+
+
+- Title: 21
+  Question: ¿Qué tensión de pico alcanza aproximadamente una tensión
+            alterna de 230 V eficaces?
+  Choices:
+    - 311 V.
+    - 230 V.
+    - 115 V.
+    - 460 V.
+
+
+- Title: 22
+  Question: ¿Qué caracteriza a un rectificador de media onda?
+  Choices:
+    - Deja pasar el semiciclo positivo de la tensión alterna y bloquea
+      el negativo.
+    - Deja pasar los dos semiciclos de la tensión alterna sin modificarlos.
+    - Bloquea el semiciclo positivo y deja pasar los dos negativos.
+    - Convierte directamente la corriente alterna en una tensión continua
+      perfectamente estable.
+
+
+- Title: 23
+  Question: ¿Cuál es el principal inconveniente de un rectificador de
+            media onda?
+  Choices:
+    - La corriente de salida es pulsante y se desperdicia la mitad de
+      la tensión de entrada.
+    - Necesita obligatoriamente seis diodos para funcionar.
+    - Solo funciona con corriente continua.
+    - Produce una tensión de salida siempre superior a la de entrada.
+
+
+- Title: 24
+  Question: ¿Qué sucede con el semiciclo negativo de la señal alterna en
+            un rectificador de media onda?
+  Choices:
+    - Es bloqueado por el diodo y no aparece como tensión de salida.
+    - Se transforma en un semiciclo positivo que alimenta la salida.
+    - Se duplica su amplitud.
+    - Se almacena en un condensador automáticamente.
+
+
+- Title: 25
+  Question: ¿Qué ventaja presenta un rectificador de onda completa frente
+            a uno de media onda?
+  Choices:
+    - Aprovecha tanto los semiciclos positivos como los negativos para
+      obtener una tensión positiva a la salida.
+    - Solo utiliza los semiciclos positivos, pero con el doble de
+      frecuencia de entrada y no utiliza los semiciclos negativos.
+    - Elimina completamente cualquier variación de tensión.
+    - No necesita diodos para funcionar.
+
+
+- Title: 26
+  Question: ¿Qué ocurre con el semiciclo negativo de la tensión alterna
+            en un rectificador de onda completa?
+  Choices:
+    - Se transforma en un semiciclo positivo a la salida.
+    - Se elimina igual que en el rectificador de media onda.
+    - Se convierte en una tensión negativa de mayor amplitud.
+    - Se transforma en corriente alterna de mayor frecuencia.
+
+
+- Title: 27
+  Question: ¿Qué número de diodos se necesita por cada línea de corriente
+            alterna en el rectificador de onda completa o en el rectificador
+            trifásico?
+  Choices:
+    - Dos diodos.
+    - Un diodo.
+    - Cuatro diodos.
+    - Seis diodos.
+
+
+- Title: 28
+  Question: En un sistema trifásico, ¿cuántos diodos se utilizan para
+            realizar la rectificación de onda completa?
+  Choices:
+    - Seis diodos.
+    - Dos diodos.
+    - Tres diodos.
+    - Doce diodos.
+
+
+- Title: 29
+  Question: ¿Por qué un rectificador trifásico de onda completa utiliza
+            seis diodos?
+  Choices:
+    - Porque tiene tres líneas de tensión y utiliza dos diodos por cada
+      línea.
+    - Porque cada fase necesita tres diodos.
+    - Porque cada línea necesita un único diodo y los otros tres son
+      condensadores.
+    - Porque utiliza dos diodos para cada semiciclo positivo y ninguno
+      para el negativo.
+
+
+- Title: 30
+  Question: ¿Qué característica tienen las dos configuraciones de
+            rectificadores de onda completa?
+  Choices:
+    - Son eléctricamente equivalentes y solo cambia la posición de los
+      diodos en el dibujo.
+    - Una rectifica media onda y la otra onda completa.
+    - Una necesita condensador y la otra no puede funcionar sin él.
+    - Una funciona con corriente alterna y la otra exclusivamente con
+      corriente continua.
+
+
+- Title: 31
+  Question: ¿Por qué la salida de un rectificador de onda completa todavía
+            no es una tensión continua perfectamente estable?
+  Choices:
+    - Porque sigue presentando valles de tensión en los que la salida
+      puede valer cero.
+    - Porque los diodos convierten la tensión positiva en negativa.
+    - Porque la frecuencia de salida es siempre cero.
+    - Porque los semiciclos positivos no llegan a la resistencia.
+
+
+- Title: 32
+  Question: ¿Qué componente se utiliza para reducir las variaciones de
+            tensión a la salida de un rectificador?
+  Choices:
+    - Un condensador.
+    - Una bobina conectada en paralelo con el diodo.
+    - Un interruptor.
+    - Una resistencia de valor alto.
+
+
+- Title: 33
+  Question: ¿Cuál es la función del condensador en un rectificador con
+            filtro?
+  Choices:
+    - Almacenar carga eléctrica para alimentar la carga cuando la tensión
+      rectificada tiene valores bajos.
+    - Bloquear permanentemente el paso de corriente hacia la resistencia
+      para mantener la tensión de salida constante.
+    - Transformar los semiciclos positivos en negativos.
+    - Aumentar la frecuencia de la corriente alterna de entrada.
+
+
+- Title: 34
+  Question: ¿Qué sucede cuando aumenta el valor del condensador de filtrado?
+  Choices:
+    - Disminuyen las variaciones de la tensión de salida y esta se vuelve
+      más estable.
+    - Aumentan siempre las variaciones de la tensión de salida.
+    - Desaparece la necesidad de utilizar diodos.
+    - La tensión de salida se convierte en corriente alterna.
+
+
+- Title: 35
+  Question: ¿Qué sucede cuando aumenta el valor del condensador de filtrado?
+  Choices:
+    - Aumenta el pulso de corriente que circula por los diodos
+      rectificadores.
+    - Aumentan siempre las variaciones de la tensión de salida.
+    - Desaparece la necesidad de utilizar diodos.
+    - La tensión de salida se convierte en corriente alterna.
+
+
+- Title: 36
+  Question: En el circuito rectificador con filtro, ¿qué sucede con la
+            corriente que absorbe el generador de corriente alterna?
+  Choices:
+    - Es pulsante, lo que puede producir distorsiones en la corriente de
+      la red eléctrica.
+    - Es constante gracias al efecto del condensador.
+    - Es siempre nula cuando se utiliza un condensador.
+    - Es una corriente continua que circula en un único sentido por la red.
+
+
+- Title: 37
+  Question: En el simulador de circuitos, ¿qué representa la gráfica verde
+            y qué representa la amarilla?
+  Choices:
+    - La verde representa la tensión y la amarilla representa la corriente.
+    - La verde representa la corriente y la amarilla representa la tensión.
+    - Ambas representan la tensión en diferentes puntos del circuito.
+    - La verde representa la resistencia y la amarilla la potencia.
+
+
+- Title: 38
+  Question: ¿Qué desplazamientos de fase deben tener tres generadores
+            trifásicos?
+  Choices:
+    - 0°, 120° y 240°.
+    - 0°, 90° y 180°.
+    - 60°, 120° y 180°.
+    - 0°, 180° y 360°.
+
+
+- Title: 39
+  Question: En un circuito rectificador con filtro. ¿Por qué no se
+            utilizan siempre condensadores de valores muy grandes?
+  Choices:
+    - Porque, aunque reducen las variaciones de tensión, también provocan
+      corrientes pulsantes muy altas.
+    - Porque, aunque reducen las variaciones de tensión, también provocan
+      corrientes de salida muy reducidas.
+    - Porque un condensador de gran capacidad bloquea todos los semiciclos
+      positivos.
+    - Porque cuanto mayor es el condensador, mayor es necesariamente el
+      rizado de tensión.
+
+
+- Title: 40
+  Question: ¿Qué rectificador genera este tipo de onda de tensión?
+  Image: ../images/electronic-diode-wave-01.png
+  Image_width: 240
+  Choices:
+    - Rectificador de media onda.
+    - Rectificador de onda completa.
+    - Rectificador de onda completa con filtro.
+    - Rectificador trifásico.
+
+
+- Title: 41
+  Question: ¿Qué rectificador genera este tipo de onda de tensión?
+  Image: ../images/electronic-diode-wave-02.png
+  Image_width: 240
+  Choices:
+    - Rectificador de onda completa.
+    - Rectificador de onda completa con filtro.
+    - Rectificador trifásico.
+    - Rectificador de media onda.
+
+
+- Title: 42
+  Question: ¿Qué rectificador genera este tipo de onda de tensión?
+  Image: ../images/electronic-diode-wave-03.png
+  Image_width: 240
+  Choices:
+    - Rectificador de onda completa con filtro.
+    - Rectificador trifásico.
+    - Rectificador de media onda.
+    - Rectificador de onda completa.
+
+
+- Title: 43
+  Question: ¿Qué rectificador genera este tipo de onda de tensión?
+  Image: ../images/electronic-diode-wave-04.png
+  Image_width: 240
+  Choices:
+    - Rectificador trifásico.
+    - Rectificador de media onda.
+    - Rectificador de onda completa.
+    - Rectificador de onda completa con filtro.

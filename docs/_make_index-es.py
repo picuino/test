@@ -125,6 +125,10 @@ index_data = [
           ["es-electronic-formato-eng-1.html", "Formato de ingeniería 1"],
           ["es-electronic-formato-eng-2.html", "Formato de ingeniería 2"],
 
+          ["es-electronic-diodes-1.html", "El diodo y el diodo rectificador"],
+          ["es-electronic-diodes-2.html", "El diodo limitador y el diodo zener"],
+          ["es-electronic-diodes-3.html", "El diodo LED"],
+
           ["es-electric-breadboard.html", "Breadboard"],
           ["es-electric-digital.html", "Electrónica digital"],
        ]
@@ -245,7 +249,7 @@ index_template = """<!DOCTYPE html>
    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 
    <!--
-   Copyright (c) 2021 Carlos Félix Pardo Martín
+   Copyright (c) 2021-2027 Carlos Félix Pardo Martín
 
    Copyright (c) 2021 James Q Quick
    https://github.com/jamesqquick/Build-A-Quiz-App-With-HTML-CSS-and-JavaScript
@@ -342,7 +346,7 @@ index_template = """<!DOCTYPE html>
    <a href="https://github.com/picuino/test/blob/master/Credits.md" target="_blank">Créditos</a>
    <a href="https://github.com/picuino/test/" target="_blank">GitHub</a>
    <a href="index.html" target="_blank">Índice</a>
-   <p>Copyright © 2021 por Carlos Félix Pardo Martín.</p>
+   <p>Copyright © 2021-2027 por Carlos Félix Pardo Martín.</p>
    <p>Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank">Creative Commons Attribution-ShareAlike 4.0</a></p>
    <p>{{ sp.sumtest }} Test de Tecnología</p>
    </div>
