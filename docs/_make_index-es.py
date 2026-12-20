@@ -128,6 +128,7 @@ index_data = [
           ["es-electronic-diodes-1.html", "El diodo y el diodo rectificador"],
           ["es-electronic-diodes-2.html", "El diodo limitador y el diodo zener"],
           ["es-electronic-diodes-3.html", "El diodo LED"],
+          ["es-electronic-transistor-1.html", "El transistor"],
 
           ["es-electric-breadboard.html", "Breadboard"],
           ["es-electric-digital.html", "Electrónica digital"],

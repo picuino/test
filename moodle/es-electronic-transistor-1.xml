@@ -1,0 +1,1349 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+
+  <question type="category">
+    <category> <text>$course$/top/Electrónica analógica/es-electronic-transistor-1</text> </category>
+    <info format="html"> <text></text> </info>
+    <idnumber></idnumber>
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>1</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cuál es la función principal de un transistor?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Amplificar la corriente eléctrica que circula por un circuito.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Transformar la corriente continua en corriente alterna.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Rectificar la corriente eléctrica en un único sentido.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantener constante la tensión eléctrica de alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>2</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué característica distingue a un transistor bipolar de otros tipos de transistores?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Está formado por tres zonas semiconductoras dopadas alternativamente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Está formado por dos zonas semiconductoras del mismo tipo.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Está compuesto por tres terminales metálicos sin material semiconductor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Está formado por una única zona semiconductora con dos contactos.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>3</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cuáles son los tres terminales de un transistor bipolar?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Colector, base y emisor.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ánodo, cátodo y base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Colector, ánodo y emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Base, cátodo y drenador.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>4</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué diferencia existe entre la estructura de un transistor NPN y la de uno PNP?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>El orden de las tres zonas semiconductoras según su dopaje positivo o negativo.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El número de terminales que tiene cada transistor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El material conductor utilizado para fabricar sus terminales.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La presencia de una resistencia interna en uno de los dos transistores.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>5</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué diferencia fundamental existe entre el funcionamiento de los transistores NPN y PNP?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>El NPN trabaja con corrientes positivas y el PNP con corrientes negativas.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El NPN trabaja con corrientes negativas y el PNP con corrientes positivas.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El NPN amplifica tensión y el PNP amplifica exclusivamente corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El NPN necesita tres tensiones de alimentación y el PNP solamente una.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>6</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué se estudia con mayor profundidad el transistor NPN que el PNP?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque resulta más eficiente a la hora de conducir corriente eléctrica.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque tiene una ganancia siempre superior a la del transistor PNP.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque puede funcionar sin corriente de base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque permite trabajar con corrientes positivas y negativas simultáneamente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>7</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué comportamiento presenta la unión base-emisor de un transistor bipolar?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Se comporta de forma similar a un diodo semiconductor.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se comporta como una resistencia de valor constante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Actúa como un interruptor que siempre permanece cerrado.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se comporta como un condensador que almacena carga eléctrica.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>08</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué tensión aproximada necesita la unión base-emisor para comenzar a conducir corriente?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>0,65 voltios.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>0,20 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>1,8 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>3,2 voltios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>09</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué función desempeña la resistencia de polarización de base en un circuito amplificador con transistor?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Permite controlar la pequeña corriente que llega a la base.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Impide que circule corriente entre el colector y el emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantiene constante la corriente de colector independientemente de la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Convierte directamente la corriente alterna en corriente continua.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>10</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo consigue un transistor amplificar la corriente eléctrica?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Una pequeña corriente de base controla una corriente mayor entre colector y emisor.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de base se transforma directamente en tensión de alimentación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente del emisor se convierte en una corriente de base más elevada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente del colector se almacena y se libera periódicamente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>11</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué representa la ganancia de corriente de un transistor?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La relación entre la corriente de colector y la corriente de base.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La relación entre la corriente de colector y la corriente de emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La suma de las corrientes que circulan por sus tres terminales.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La diferencia entre la corriente de colector y la corriente de base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>12</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué símbolos se utilizan habitualmente para representar la ganancia de corriente de un transistor?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>β y hfe.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>α y Vbe.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>R y Vcc.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ic y Ie.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>13</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué relación existe entre la corriente de colector y la corriente de base en un transistor típico?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La corriente de colector suele ser entre 50 y 300 veces mayor.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de base suele ser entre 50 y 300 veces mayor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Ambas corrientes tienen siempre el mismo valor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de colector suele ser entre 10 y 30 veces mayor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>14</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué característica tienen las unidades de medida de la ganancia de un transistor?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Es una magnitud adimensional, porque relaciona dos corrientes.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se mide en amperios, porque depende de la corriente de colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se mide en voltios, porque depende de la tensión de base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se mide en ohmios, porque depende de la resistencia de polarización.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>15</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué caracteriza a los transistores de potencia?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Son capaces de conducir corrientes elevadas, superiores a un amperio.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Están diseñados para trabajar exclusivamente con corrientes inferiores a un miliamperio.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Presentan siempre una ganancia de corriente superior a 300.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se utilizan únicamente para amplificar señales de radiofrecuencia.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>16</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué sucede con la ganancia de algunos transistores de potencia cuando trabajan con corrientes elevadas?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Puede disminuir por debajo de 50.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumenta necesariamente por encima de 300.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Se mantiene siempre en un valor de 100.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Desaparece por completo al superar un amperio.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>17</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo influye la frecuencia de trabajo en la ganancia de un transistor de alta frecuencia?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La ganancia disminuye cuando la frecuencia se acerca a su límite de funcionamiento.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia aumenta continuamente al acercarse a su frecuencia límite.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia permanece constante para cualquier frecuencia de trabajo.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia depende exclusivamente de la resistencia del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>18</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un transistor tiene una corriente de base de 20 microamperios y una ganancia de 100. ¿Qué corriente circulará por el colector?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>2 miliamperios.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>0,2 miliamperios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>20 miliamperios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>200 miliamperios.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>19</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En un circuito amplificador, la corriente de base es de 0,03 mA y la corriente de colector es de 3 mA. ¿Cuál es la ganancia del transistor?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La ganancia vale 100.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia vale 10.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia vale 30.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia vale 300.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>20</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un transistor presenta una corriente de base de 40 microamperios y una corriente de colector de 8 miliamperios. ¿Qué ganancia tiene?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La ganancia vale 200.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia vale 20.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia vale 80.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia vale 400.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>21</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cuál es la fórmula de la ganancia del transistor bipolar?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>hfe = I_colector / I_base</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>hfe = I_base / I_colector</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>hfe = I_colector / I_emisor</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>hfe = I_base / I_emisor</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>22</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un alumno aumenta la corriente de base mediante el ajuste de la resistencia de polarización. ¿Qué sucede en el transistor mientras trabaja en su zona de amplificación?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Aumenta la corriente de colector.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Disminuye la corriente de colector al aumentar la corriente de base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de colector permanece constante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumenta únicamente la tensión de base sin variar las corrientes.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>23</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En un circuito, la corriente de base aumenta tanto que el transistor entra en saturación. ¿Qué comportamiento debe esperarse?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La corriente de colector deja de aumentar proporcionalmente a la corriente de base.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de colector continúa aumentando según la ganancia inicial.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de base disminuye automáticamente hasta desaparecer.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La ganancia aumenta porque el transistor conduce más corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>24</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un transistor trabaja como amplificador analógico y se aumenta excesivamente la corriente de base. ¿Por qué este ajuste puede perjudicar el funcionamiento del circuito?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque el transistor puede entrar en saturación y dejar de amplificar linealmente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la ganancia aumenta y la señal de salida se vuelve necesariamente menos precisa.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la corriente de base pasa a circular exclusivamente por el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la tensión base-emisor desaparece cuando aumenta la corriente de colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>25</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo se llama el terminal 1 de este transistor?</p> 
+         <p><img src="@@PLUGINFILE@@/11e278b444c735875cf4.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="240"></p>
+         ]]></text>
+      <file name="11e278b444c735875cf4.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Colector</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Emisor</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Base</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Cátodo</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>26</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo se llama el terminal 2 de este transistor?</p> 
+         <p><img src="@@PLUGINFILE@@/11e278b444c735875cf4.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="240"></p>
+         ]]></text>
+      <file name="11e278b444c735875cf4.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Base</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Colector</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Emisor</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Cátodo</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>27</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo se llama el terminal 3 de este transistor?</p> 
+         <p><img src="@@PLUGINFILE@@/11e278b444c735875cf4.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="240"></p>
+         ]]></text>
+      <file name="11e278b444c735875cf4.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Emisor</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Colector</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Base</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Cátodo</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>28</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo se llama el terminal 1 de este transistor?</p> 
+         <p><img src="@@PLUGINFILE@@/82ba5fe8f0da26bc46b6.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="240"></p>
+         ]]></text>
+      <file name="82ba5fe8f0da26bc46b6.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Emisor</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Colector</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Base</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Cátodo</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>29</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo se llama el terminal 2 de este transistor?</p> 
+         <p><img src="@@PLUGINFILE@@/82ba5fe8f0da26bc46b6.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="240"></p>
+         ]]></text>
+      <file name="82ba5fe8f0da26bc46b6.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Base</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Colector</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Emisor</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Cátodo</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>30</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo se llama el terminal 3 de este transistor?</p> 
+         <p><img src="@@PLUGINFILE@@/82ba5fe8f0da26bc46b6.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="240"></p>
+         ]]></text>
+      <file name="82ba5fe8f0da26bc46b6.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Colector</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Emisor</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Base</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Cátodo</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+</quiz>
