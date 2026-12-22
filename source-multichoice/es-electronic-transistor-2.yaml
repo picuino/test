@@ -1,0 +1,421 @@
+﻿
+Category: Electrónica analógica
+Title: El transistor en emisor común
+Copyright: 2026 por Carlos Félix Pardo Martín
+License: Creative Commons Attribution-ShareAlike 4.0
+License_link: https://creativecommons.org/licenses/by-sa/4.0/deed.es
+Source_link: ../es/electronic-bjt-common-e.html
+Show_max: 0
+
+---
+
+#
+# El transistor en emisor común
+#
+
+- Title: 01
+  Question: ¿Qué elemento del transistor se conecta a masa
+            en la configuración de emisor común?
+  Choices:
+    - El emisor.
+    - La base.
+    - El colector.
+    - La base y el colector.
+
+- Title: 02
+  Question: ¿Por qué recibe el nombre de configuración de emisor común?
+  Choices:
+    - Porque el emisor es el terminal común al circuito de entrada y
+      al de salida.
+    - Porque la señal de entrada y la de salida utilizan exclusivamente
+      el emisor.
+    - Porque la base es común a los circuitos de entrada y salida.
+    - Porque el colector está conectado directamente a masa.
+
+- Title: 03
+  Question: ¿Por qué terminal del transistor se introduce la señal que
+            se desea amplificar en la configuración de emisor común?
+  Choices:
+    - Por la base.
+    - Por el colector.
+    - Por el emisor.
+    - Por la resistencia de salida.
+
+- Title: 04
+  Question: ¿Por qué terminal se obtiene la señal amplificada en la
+            configuración de emisor común?
+  Choices:
+    - Por el colector.
+    - Por la base.
+    - Por el emisor.
+    - Por la resistencia de polarización.
+
+- Title: 05
+  Question: ¿Qué dos magnitudes de la señal de entrada permite
+            amplificar la configuración de emisor común?
+  Choices:
+    - La tensión y la corriente.
+    - La tensión y la frecuencia.
+    - La resistencia y la frecuencia.
+    - La potencia y la resistencia.
+
+- Title: 06
+  Question: ¿En qué tipo de etapas de un amplificador resulta
+            especialmente útil la configuración de emisor común?
+  Choices:
+    - En las etapas amplificadoras de entrada e intermedias.
+    - Exclusivamente en las etapas finales de salida.
+    - En las etapas destinadas únicamente a reducir la corriente.
+    - En las etapas que eliminan las señales alternas.
+
+- Title: 07
+  Question: ¿Qué característica tiene la señal de entrada utilizada
+            en la simulación del transistor en emisor común?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Es una pequeña señal alterna de 0,25 voltios de pico.
+    - Es una señal continua de 0,25 voltios.
+    - Es una señal alterna de 6 voltios de pico.
+    - Es una señal continua de 6 voltios.
+
+- Title: 08
+  Question: ¿Cuál es la función principal de la resistencia R1 en el
+            circuito?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Limitar la corriente de entrada a un valor pequeño.
+    - Añadir corriente continua para polarizar la base.
+    - Convertir la corriente de colector en tensión de salida.
+    - Amplificar directamente la tensión de entrada.
+
+- Title: 9
+  Question: ¿Qué función desempeña la resistencia R2 en el circuito de
+            emisor común?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Añade una pequeña corriente continua positiva a la base para
+      permitir el funcionamiento del transistor.
+    - Limita la corriente alterna que llega a la base para evitar
+      su amplificación.
+    - Convierte la corriente del colector en una tensión de salida.
+    - Reduce la corriente que circula por el colector hasta igualarla
+      con la de base.
+
+- Title: 10
+  Question: ¿Cómo se denomina la pequeña corriente continua que R2
+            añade a la corriente de entrada en la base?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Corriente de polarización.
+    - Corriente de salida.
+    - Corriente de colector.
+    - Corriente de realimentación.
+
+- Title: 11
+  Question: ¿Por qué es necesario añadir una corriente continua positiva
+            a la señal alterna de entrada?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Porque el transistor solo puede amplificar corrientes positivas.
+    - Porque el transistor solo puede amplificar corrientes negativas.
+    - Porque la corriente alterna no puede circular por la base.
+    - Porque la corriente continua impide que circule corriente por el
+      colector.
+
+- Title: 12
+  Question: ¿Qué sucede con una señal alterna de entrada si no se añade
+            la corriente de polarización necesaria?
+  Choices:
+    - Parte de la señal no podrá ser amplificada correctamente porque
+      incluye corrientes negativas.
+    - Toda la señal se convierte en corriente continua antes de llegar
+      al transistor.
+    - La señal aumenta automáticamente su amplitud al atravesar R1.
+    - La corriente del colector permanece constante e independiente de
+      la entrada.
+
+- Title: 13
+  Question: ¿Qué relación existe entre la corriente que entra por la
+            base y la que circula por el colector en la simulación?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - La corriente de colector es aproximadamente 100 veces mayor.
+    - La corriente de base es aproximadamente 100 veces mayor.
+    - Ambas corrientes tienen siempre el mismo valor.
+    - La corriente de colector es aproximadamente 10 veces menor.
+
+- Title: 14
+  Question: ¿Qué función desempeña el transistor NPN en el circuito
+            amplificador en emisor común?
+  Choices:
+    - Recibe una pequeña corriente por la base y permite obtener una
+      corriente mayor por el colector.
+    - Recibe una corriente elevada por la base y genera una corriente
+      menor por el colector.
+    - Transforma directamente la corriente alterna en corriente continua.
+    - Limita la corriente de colector para mantenerla igual a la
+      corriente de base.
+
+- Title: 15
+  Question: ¿Qué función realiza la resistencia R3 en el circuito?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Recibe la corriente de colector y la convierte en tensión de salida.
+    - Añade corriente continua a la base para polarizar el transistor.
+    - Limita la corriente de entrada procedente del generador.
+    - Amplifica directamente la corriente que recibe desde el generador.
+
+- Title: 16
+  Question: ¿Qué corriente circula por la resistencia R3?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - La corriente de colector del transistor.
+    - La corriente alterna del generador antes de llegar a R1.
+    - Exclusivamente la corriente de polarización de la base.
+    - Una corriente independiente de las corrientes del transistor.
+
+- Title: 17
+  Question: ¿Qué relación existe entre la resistencia R3 y la
+            obtención de la tensión de salida?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - La corriente de colector atraviesa R3 y permite obtener una
+      tensión de salida.
+    - R3 genera una corriente continua que se suma a la señal de entrada.
+    - R3 determina directamente la corriente de polarización de la base.
+    - R3 impide que la corriente de colector produzca una tensión de
+      salida.
+
+- Title: 18
+  Question: ¿Qué relación existe entre las funciones de R1 y R2 en el
+            circuito?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - R1 limita la corriente de entrada y R2 establece la corriente
+      continua de polarización.
+    - R1 establece la polarización y R2 limita la corriente alterna de
+      entrada.
+    - Ambas resistencias convierten la corriente de colector en tensión
+      de salida.
+    - Ambas resistencias amplifican directamente la corriente que entra
+      por la base.
+
+- Title: 19
+  Question: ¿Por qué la corriente de polarización debe sumarse a la
+            señal alterna en lugar de sustituirla?
+  Choices:
+    - Porque permite mantener una corriente positiva mientras la
+      señal alterna introduce sus variaciones.
+    - Porque transforma la señal alterna en una corriente negativa
+      constante.
+    - Porque elimina las variaciones de la señal y mantiene constante
+      la corriente de base.
+    - Porque permite que la señal de entrada circule directamente por
+      el colector.
+
+- Title: 20
+  Question: ¿Qué objetivo tiene modificar la resistencia R2 en
+            los ejercicios de simulación?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Observar cómo cambia la tensión continua de salida al modificar
+      la polarización del transistor.
+    - Comprobar cómo cambia la frecuencia de la señal generada.
+    - Determinar cómo se modifica la conexión del emisor a masa.
+    - Medir la resistencia interna del generador de señal.
+
+- Title: 21
+  Question: ¿Qué problema se pretende evitar al ajustar la resistencia
+            de polarización R2?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Que la señal de salida aparezca recortada.
+    - Que la corriente de colector sea mayor que la de base.
+    - Que el emisor permanezca conectado a masa.
+    - Que la señal de entrada sea de naturaleza alterna.
+
+- Title: 22
+  Question: ¿Qué función desempeña el osciloscopio en los ejercicios
+            de ajuste del amplificador?
+  Choices:
+    - Permite observar las señales y orientar los cambios en los
+      valores de las resistencias.
+    - Permite modificar directamente la corriente de base sin cambiar
+      las resistencias.
+    - Permite medir exclusivamente la resistencia del transistor.
+    - Permite sustituir el generador de señal por una fuente continua.
+
+- Title: 23
+  Question: ¿Qué relación existe entre la amplificación de corriente
+            del transistor y la función de R3?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - El transistor amplifica la corriente de base y R3 transforma
+      esa corriente de colector en tensión.
+    - R3 amplifica la corriente de base y el transistor transforma
+      esa corriente en tensión.
+    - El transistor reduce la corriente de base y R3 recupera su
+      valor original.
+    - R3 genera la corriente de colector sin depender del
+      funcionamiento del transistor.
+
+- Title: 24
+  Question: ¿Cuál es el objetivo general del circuito de emisor común?
+  Choices:
+    - Obtener una señal amplificada a partir de una pequeña señal
+      aplicada a la base.
+    - Obtener una señal continua estable a partir de una señal alterna
+      aplicada al colector.
+    - Reducir la corriente de entrada hasta conseguir que sea igual a
+      la de salida.
+    - Transformar una señal de entrada en otra de igual amplitud y
+      corriente.
+
+- Title: 25
+  Question: En un circuito de emisor común, un alumno conecta la señal
+            de entrada al colector y pretende obtener la salida por la
+            base. ¿Cómo debe corregir la conexión para que funcione
+            correctamente el amplificador?
+  Choices:
+    - Introducir la señal por la base y obtener la señal amplificada por
+      el colector.
+    - Introducir la señal por el emisor y obtener la salida por la base.
+    - Introducir la señal por el colector y obtener la salida por el
+      emisor.
+    - Introducir la señal por R3 y obtener la salida por R1.
+
+- Title: 26
+  Question: Un alumno observa que la corriente alterna aplicada a la
+            base presenta valores positivos y negativos. ¿Qué debe
+            incorporar al circuito para que el transistor pueda
+            amplificarla correctamente?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Una corriente continua positiva de polarización mediante
+      la resistencia R2.
+    - Una resistencia R3 que elimine las corrientes negativas de entrada.
+    - Una corriente continua negativa que sustituya a la señal alterna.
+    - Una resistencia R1 que transforme la señal alterna en continua.
+
+- Title: 27
+  Question: En una simulación, la corriente de base presenta un valor de
+            60 microamperios. Si la ganancia del transistor vale 100,
+            ¿qué corriente tendrá la resistencia R3?
+  Choices:
+    - Aproximadamente 6 miliamperios.
+    - Aproximadamente 600 microamperios.
+    - Aproximadamente 60 miliamperios.
+    - Aproximadamente 0,6 miliamperios.
+
+- Title: 28
+  Question: Un alumno quiere modificar el circuito para amplificar una
+            señal senoidal de entrada de 1 voltio y obtener una señal de
+            salida de al menos 4 voltios. Según las indicaciones del
+            ejercicio, ¿qué cambios debe realizar?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Aumentar la señal de entrada, reducir R3 y ajustar R2 para evitar
+      el recorte.
+    - Reducir la señal de entrada, aumentar R3 y eliminar la polarización.
+    - Aumentar la señal de entrada, aumentar R3 y reducir a cero la
+      corriente de base.
+    - Mantener la señal de entrada, eliminar R1 y desconectar el emisor
+      de masa.
+
+- Title: 29
+  Question: Al realizar el ejercicio de amplificación de una señal
+            senoidal de 1 voltio, un alumno modifica R3, pero la señal
+            de salida sigue apareciendo recortada.
+            ¿Qué debe ajustar a continuación?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - La resistencia R2 para modificar la polarización del transistor.
+    - La resistencia R1 para desconectar la corriente de polarización.
+    - La conexión del emisor para eliminar la corriente de colector.
+    - El generador para convertir la señal senoidal en continua.
+
+- Title: 30
+  Question: En una simulación, el alumno reduce el valor de R2 de acuerdo
+            con el ejercicio propuesto. ¿Qué debe hacer para comprobar el
+            efecto de este cambio?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Observar la gráfica de la tensión de salida y compararla con la
+      anterior.
+    - Medir únicamente la corriente del generador sin observar la salida.
+    - Modificar simultáneamente R1 y R3 para mantener constante la
+      polarización.
+    - Desconectar el transistor y medir la tensión entre sus terminales.
+
+- Title: 31
+  Question: Un alumno aumenta el valor de R2 para estudiar su influencia
+            en el amplificador. ¿Qué procedimiento permite analizar
+            correctamente el resultado?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - Observar la gráfica de salida y comprobar cómo cambia respecto
+      a la situación inicial.
+    - Mantener fija la señal de salida y modificar la frecuencia del
+      generador.
+    - Eliminar R3 y medir únicamente la corriente que circula por la base.
+    - Cambiar la conexión del emisor y comparar la resistencia de entrada.
+
+- Title: 32
+  Question: Un alumno desea reducir la variación de la tensión de salida
+            de 5 voltios a solo 2 voltios. ¿Qué componente debe modificar?
+  Image: ../images/electronic-analog-bjt-01.png
+  Image_width: 480
+  Choices:
+    - La resistencia de salida R3, sustituyéndola por otra de menor
+      valor.
+    - La resistencia de salida R3, sustituyéndola por otra de mayor
+      valor.
+    - La resistencia de entrada R1, sustituyéndola por otra de menor
+      valor.
+    - La resistencia de polarización R2, sustituyéndola por otra de
+      menor valor.
+
+- Title: 33
+  Question: En un amplificador de emisor común, un alumno quiere
+            identificar qué componente convierte la corriente amplificada
+            del colector en una tensión de salida.
+            ¿Qué elemento debe localizar?
+  Choices:
+    - La resistencia R3, conectada al circuito de colector.
+    - La resistencia R1, conectada al circuito de entrada.
+    - La resistencia R2, encargada de polarizar la base.
+    - El generador, encargado de proporcionar la señal alterna.
+
+- Title: 34
+  Question: Un alumno observa que la señal de salida no está recortada
+            después de modificar los componentes del amplificador.
+            ¿Qué relación entre los ajustes realizados y el funcionamiento
+            del circuito debe tener en cuenta?
+  Choices:
+
+    - R3 determina la variación de la tensión de salida y R2 permite
+      ajustar la polarización para evitar el recorte.
+    - R1 determina la polarización y R3 añade corriente continua a la
+      base para evitar el recorte.
+    - R2 limita la corriente de colector y R1 convierte esa corriente
+      en tensión de salida.
+    - R3 establece la corriente de entrada y R2 amplifica directamente
+      la señal alterna del generador.

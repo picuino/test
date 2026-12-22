@@ -129,6 +129,7 @@ index_data = [
           ["es-electronic-diodes-2.html", "El diodo limitador y el diodo zener"],
           ["es-electronic-diodes-3.html", "El diodo LED"],
           ["es-electronic-transistor-1.html", "El transistor"],
+          ["es-electronic-transistor-2.html", "El transistor en emisor común"],
 
           ["es-electric-breadboard.html", "Breadboard"],
           ["es-electric-digital.html", "Electrónica digital"],
