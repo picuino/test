@@ -1,0 +1,404 @@
+﻿
+Category: Electrónica analógica
+Title: El transistor en colector común
+Copyright: 2026 por Carlos Félix Pardo Martín
+License: Creative Commons Attribution-ShareAlike 4.0
+License_link: https://creativecommons.org/licenses/by-sa/4.0/deed.es
+Source_link: ../es/electronic-bjt-common-c.html
+Show_max: 0
+
+---
+
+#
+# El transistor en colector común
+#
+
+- Title: 01
+  Question: ¿Qué nombre recibe habitualmente la configuración de un
+            transistor en colector común?
+  Choices:
+    - Seguidor de emisor.
+    - Amplificador de base.
+    - Seguidor de colector.
+    - Amplificador de emisor común.
+
+- Title: 02
+  Question: ¿Cómo se conecta el colector de un transistor NPN en la
+            configuración de colector común?
+  Choices:
+    - A la tensión positiva de alimentación.
+    - A la señal alterna de entrada mediante una resistencia.
+    - A la resistencia de salida para obtener la señal amplificada.
+    - A la tensión negativa de alimentación.
+
+- Title: 03
+  Question: ¿Por qué recibe esta configuración el nombre de colector común?
+  Choices:
+    - Porque el colector está conectado a la alimentación positiva y no
+      constituye la entrada ni la salida de señal.
+    - Porque la señal de entrada y la de salida se conectan directamente
+      al colector.
+    - Porque la corriente de entrada y la de salida circulan
+      exclusivamente por el colector.
+    - Porque el colector comparte la misma resistencia con la base y con
+      el emisor.
+
+- Title: 04
+  Question: ¿Por qué terminal del transistor se introduce la señal que se
+            desea amplificar en la configuración de colector común?
+  Choices:
+    - Por la base.
+    - Por el colector.
+    - Por el emisor.
+    - Por la resistencia de salida.
+
+- Title: 05
+  Question: ¿Por qué terminal se obtiene la señal amplificada en la
+            configuración de colector común?
+  Choices:
+    - Por el emisor.
+    - Por el colector.
+    - Por la base.
+    - Por la alimentación positiva.
+
+- Title: 06
+  Question: ¿Qué magnitud eléctrica amplifica principalmente la
+            configuración de colector común?
+  Choices:
+    - La corriente eléctrica.
+    - La tensión eléctrica.
+    - La frecuencia de la señal.
+    - La tensión de alimentación.
+
+- Title: 07
+  Question: ¿Qué relación existe entre la tensión de entrada y la tensión
+            de salida en un seguidor de emisor?
+  Choices:
+    - La salida presenta prácticamente la misma tensión que la entrada.
+    - La salida presenta una tensión varias veces superior a la entrada.
+    - La salida presenta una tensión opuesta a la entrada.
+    - La salida mantiene siempre una tensión independiente de la entrada.
+
+- Title: 08
+  Question: ¿A qué se debe principalmente la diferencia entre las
+            tensiones de entrada y salida en un seguidor de emisor?
+  Choices:
+    - A la caída de tensión existente entre la base y el emisor del
+      transistor.
+    - A la caída de tensión producida exclusivamente en el colector.
+    - A la tensión alterna generada por la resistencia de salida.
+    - A la diferencia de frecuencia entre la base y el emisor.
+
+- Title: 09
+  Question: ¿Qué valor aproximado tiene la tensión entre la entrada por la
+            base y la salida por el emisor del transistor en
+            configuración de colector común?
+  Choices:
+    - 0,65 voltios.
+    - 0,20 voltios.
+    - 1,8 voltios.
+    - 3,2 voltios.
+
+- Title: 10
+  Question: ¿Qué ventaja ofrece el seguidor de emisor cuando se necesita
+            alimentar una carga que requiere bastante corriente?
+  Choices:
+    - Permite proporcionar una corriente elevada sin modificar
+      significativamente la tensión de la señal.
+    - Permite aumentar considerablemente la tensión sin modificar la
+      corriente.
+    - Permite eliminar la necesidad de utilizar una alimentación continua.
+    - Permite obtener una señal de salida sin circulación de corriente.
+
+- Title: 11
+  Question: ¿En qué tipo de etapa de un circuito resulta especialmente
+            útil la configuración de colector común?
+  Choices:
+    - En las etapas de salida que necesitan suministrar una corriente elevada.
+    - En las etapas de entrada que necesitan multiplicar la tensión.
+    - En las etapas de alimentación que necesitan generar corriente alterna.
+    - En las etapas de control que necesitan invertir la señal de entrada.
+
+- Title: 12
+  Question: ¿Qué característica de un altavoz justifica que pueda
+            utilizarse un transistor en colector común en su etapa de
+            salida?
+  Choices:
+    - Necesita recibir una corriente suficiente para poder funcionar.
+    - Necesita recibir una tensión de salida siempre superior a la de
+      entrada.
+    - Necesita recibir una señal sin componente de corriente continua.
+    - Necesita recibir una señal cuya frecuencia sea mayor que la original.
+
+- Title: 13
+  Question: ¿Qué función desempeña el generador de señal alterna en la
+            simulación presentada?
+  Image: ../images/electronic-analog-bjt-03.png
+  Image_width: 400
+  Choices:
+    - Proporcionar la señal de entrada alterna de 2 voltios de pico.
+    - Proporcionar una tensión continua de 4 voltios a la base.
+    - Recoger la corriente amplificada que circula por el emisor.
+    - Transformar la corriente del transistor en tensión de salida.
+
+- Title: 14
+  Question: ¿Qué función desempeña el generador de tensión continua de
+            la simulación?
+  Image: ../images/electronic-analog-bjt-03.png
+  Image_width: 400
+  Choices:
+    - Añadir 4 voltios a la señal alterna para evitar que aparezcan
+      tensiones negativas.
+    - Reducir la señal alterna de entrada hasta alcanzar 0,65 voltios.
+    - Convertir la corriente amplificada del emisor en una señal alterna.
+    - Mantener constante la tensión de salida independientemente de la
+      entrada.
+
+- Title: 15
+  Question: ¿Por qué es necesario añadir una tensión continua positiva a
+            la señal alterna de entrada?
+  Image: ../images/electronic-analog-bjt-03.png
+  Image_width: 400
+  Choices:
+    - Porque el transistor solo puede amplificar tensiones positivas.
+    - Porque el transistor solo puede amplificar tensiones negativas.
+    - Porque la señal alterna no puede llegar directamente a la base.
+    - Porque la resistencia de salida necesita una tensión negativa
+      permanente.
+
+- Title: 16
+  Question: ¿Qué sucede con la corriente que llega a la base del
+            transistor en una etapa en configuración de colector común?
+  Choices:
+    - Se amplifica y permite obtener una corriente mayor en el emisor.
+    - Se transforma completamente en tensión y desaparece del circuito.
+    - Se reduce hasta convertirse en la corriente que circula por la
+      resistencia de salida.
+    - Se mantiene constante y obliga a que la corriente del emisor sea
+      igual a ella.
+
+- Title: 17
+  Question: ¿Qué relación describe correctamente el comportamiento de la
+            señal en un seguidor de emisor?
+  Choices:
+    - Una pequeña corriente de entrada permite controlar una corriente de
+      salida mucho mayor.
+    - Una pequeña tensión de entrada permite generar una tensión de
+      salida mucho mayor.
+    - Una corriente elevada de entrada permite obtener una corriente de
+      salida menor.
+    - Una tensión elevada de entrada permite obtener una señal de salida
+      invertida.
+
+- Title: 18
+  Question: ¿Qué función desempeña la resistencia R2 en el circuito de
+            la simulación?
+  Image: ../images/electronic-analog-bjt-03.png
+  Image_width: 400
+  Choices:
+    - Recibe la corriente del emisor y la convierte en una tensión de
+      salida.
+    - Recibe la señal de la base y la convierte en una tensión de
+      alimentación.
+    - Limita la corriente del colector y genera la señal de entrada.
+    - Añade una tensión continua positiva a la señal alterna.
+
+- Title: 19
+  Question: ¿Qué diferencia fundamental existe entre la señal que recibe
+            la base y la corriente que se obtiene en el emisor?
+  Choices:
+    - La base recibe una señal con poca corriente y el emisor proporciona
+      una corriente mucho mayor.
+    - La base recibe una corriente elevada y el emisor proporciona una
+      corriente mucho menor.
+    - La base recibe una señal de tensión y el emisor proporciona
+      exclusivamente una tensión continua.
+    - La base recibe una señal alterna y el emisor proporciona una señal
+      de frecuencia diferente.
+
+- Title: 20
+  Question: ¿Qué diferencia existe entre la amplificación de corriente y
+            la amplificación de tensión en la configuración de colector
+            común?
+  Choices:
+    - Se consigue aumentar la corriente, mientras que la tensión de salida
+      permanece próxima a la de entrada.
+    - Se consigue aumentar la tensión, mientras que la corriente de salida
+      permanece próxima a la de entrada.
+    - Se consigue aumentar simultáneamente la tensión y la frecuencia de
+      la señal de entrada.
+    - Se consigue invertir la tensión y mantener constante la corriente
+      de salida.
+
+- Title: 21
+  Question: ¿Qué característica de la tensión de salida permite considerar
+            esta configuración como un seguidor de señal?
+  Choices:
+    - La tensión de salida sigue las variaciones de la entrada manteniendo
+      una diferencia aproximada de 0,65 voltios.
+    - La tensión de salida permanece constante aunque cambie la tensión de
+      entrada.
+    - La tensión de salida aumenta progresivamente respecto a cada
+      variación de la entrada.
+    - La tensión de salida reproduce las variaciones de entrada con
+      polaridad contraria.
+
+- Title: 22
+  Question: ¿Qué combinación de características describe correctamente el
+            funcionamiento global del circuito de colector común?
+  Choices:
+    - Entrada por la base, salida por el emisor y amplificación
+      principalmente de corriente.
+    - Entrada por el emisor, salida por la base y amplificación
+      principalmente de tensión.
+    - Entrada por el colector, salida por la base y amplificación
+      principalmente de frecuencia.
+    - Entrada por la base, salida por el colector y amplificación
+      principalmente de tensión.
+
+- Title: 23
+  Question: En un amplificador en configuración de colector común
+            ¿por dónde entra la señal de entrada?
+  Choices:
+    - Por la base del transistor.
+    - Por el colector del transistor.
+    - Por el emisor del transistor.
+    - Por la tensión de alimentación positiva.
+
+- Title: 24
+  Question: En un amplificador en configuración de colector común
+            ¿por dónde sale la señal de salida?
+  Choices:
+    - Por el emisor del transistor.
+    - Por la base del transistor.
+    - Por el colector del transistor.
+    - Por la tensión de alimentación positiva.
+
+- Title: 25
+  Question: En un amplificador en configuración de colector común
+            ¿dónde se conecta el colector del transistor?
+  Choices:
+    - A la tensión de alimentación positiva.
+    - A la señal de entrada.
+    - A la resistencia de salida.
+    - A la tensión de alimentación negativa.
+
+- Title: 26
+  Question: En la simulación, la señal de entrada presenta una tensión de 
+            4 voltios más una señal alterna de 2 voltios de pico.
+            ¿Qué tensión aproximada tendrá la salida cuando la entrada
+            alcance su valor máximo?
+  Choices:
+    - 5,35 voltios.
+    - 6,65 voltios.
+    - 6,00 voltios.
+    - 4,65 voltios.
+
+- Title: 27
+  Question: En un instante determinado, la tensión de entrada de un
+            seguidor de emisor es de 5 voltios. Considerando una caída de
+            0,65 voltios entre base y emisor,
+            ¿qué tensión se obtiene aproximadamente en la salida?
+  Choices:
+    - 4,35 voltios.
+    - 5,65 voltios.
+    - 5,00 voltios.
+    - 0,65 voltios.
+
+- Title: 28
+  Question: Un circuito recibe una señal de entrada de pequeña corriente
+            y debe alimentar una carga que necesita una corriente
+            considerable. La tensión de salida debe mantenerse próxima a
+            la de entrada. ¿Qué configuración resulta adecuada?
+  Choices:
+    - Un transistor en configuración de colector común.
+    - Un transistor en configuración de colector abierto.
+    - Un transistor utilizado únicamente como interruptor.
+    - Un transistor en configuración de amplificación de tensión.
+
+- Title: 29
+  Question: En el circuito de colector común se aumenta la resistencia R2
+            hasta 1000 Ω. ¿Qué magnitudes deben observarse para analizar
+            el efecto de esta modificación?
+  Image: ../images/electronic-analog-bjt-03.png
+  Image_width: 400
+  Choices:
+    - La tensión de salida y la corriente de salida.
+    - La tensión de alimentación y la frecuencia de entrada.
+    - La tensión de base y la polaridad del colector.
+    - La corriente de base y la frecuencia del generador.
+
+- Title: 30
+  Question: Un alumno observa que la tensión de salida sigue las
+            variaciones de la tensión de entrada, pero presenta un valor
+            ligeramente inferior en una etapa en colector común.
+            ¿Qué explicación corresponde al funcionamiento del circuito?
+  Image: ../images/electronic-analog-bjt-03.png
+  Image_width: 400
+  Choices:
+    - Existe una caída de tensión aproximada de 0,65 voltios entre la base
+      y el emisor.
+    - La resistencia R2 elimina parte de la señal alterna de entrada.
+    - El transistor invierte parcialmente la señal al amplificar la
+      corriente.
+    - El generador de tensión continua reduce la amplitud de la señal.
+
+- Title: 31
+  Question: Se necesita diseñar una etapa de salida para mover un altavoz
+            utilizando una señal procedente de una etapa anterior que
+            proporciona poca corriente. ¿Qué ventaja aporta el transistor
+            en colector común?
+  Choices:
+    - Permite obtener una corriente mayor manteniendo aproximadamente la
+      tensión de la señal.
+    - Permite obtener una tensión mucho mayor sin aumentar la corriente
+      disponible.
+    - Permite eliminar la necesidad de una señal de entrada por la base.
+    - Permite convertir directamente la señal alterna en una tensión
+      continua.
+
+- Title: 32
+  Question: En la simulación, la señal alterna tiene un valor central de
+            4 voltios y una amplitud de 2 voltios. ¿Por qué no se utiliza
+            directamente una señal alterna centrada en cero voltios?
+  Image: ../images/electronic-analog-bjt-03.png
+  Image_width: 400
+  Choices:
+    - Porque podría presentar valores negativos y el transistor solo
+      amplifica corrientes positivas.
+    - Porque una señal centrada en cero no puede producir una tensión de
+      salida.
+    - Porque el transistor necesita que la señal de entrada tenga una
+      amplitud de 4 voltios.
+    - Porque la resistencia R2 solo puede funcionar con señales de
+      tensión constante.
+
+- Title: 33
+  Question: Un alumno conecta la entrada a la base e intenta obtener
+            la señal amplificada por el colector. 
+            ¿Qué cambio debe realizar para seguir la configuración de 
+            colector común?
+  Choices:
+    - Obtener la señal de salida por el emisor y mantener el colector
+      conectado a la tensión positiva.
+    - Obtener la señal de salida por la base y conectar el colector a una
+      resistencia de salida.
+    - Obtener la señal de salida por el colector y conectar el emisor a
+      la alimentación positiva.
+    - Obtener la señal de salida por el emisor y conectar la base
+      directamente a tierra.
+
+- Title: 34
+  Question: Un circuito presenta una tensión de entrada y otra de salida
+            prácticamente iguales, pero la corriente disponible en la
+            salida es mucho mayor. ¿Qué interpretación permite identificar
+            correctamente su funcionamiento?
+  Choices:
+    - Está trabajando como seguidor de emisor, amplificando la corriente
+      sin modificar significativamente la tensión.
+    - Está trabajando como amplificador de tensión, aumentando la amplitud
+      de la señal.
+    - Está trabajando como inversor, cambiando la polaridad de la señal de
+      entrada.
+    - Está trabajando como generador, produciendo una señal independiente
+      de la entrada.
