@@ -494,6 +494,11 @@ https://creativecommons.org/licenses/by-sa/4.0/deed.es
 ![](images/thumbs/mecan-pandeo-01.png)
 
 
+![](images/thumbs/electronic-analog-bjt-01.png)
+![](images/thumbs/electronic-analog-bjt-03.png)
+![](images/thumbs/electronic-analog-bjt-04.png)
+![](images/thumbs/electronic-analog-bjt-npn.png)
+![](images/thumbs/electronic-analog-bjt-pnp.png)
 ![](images/thumbs/electronic-diode-limitador-01.png)
 ![](images/thumbs/electronic-diode-limitador-02.png)
 ![](images/thumbs/electronic-diode-limitador-03.png)

@@ -1,0 +1,1411 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+
+  <question type="category">
+    <category> <text>$course$/top/Electrónica analógica/es-electronic-transistor-4</text> </category>
+    <info format="html"> <text></text> </info>
+    <idnumber></idnumber>
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>1</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué característica define principalmente la configuración de un transistor en base común?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La base está conectada a una tensión fija, la entrada llega por el emisor y la salida se obtiene por el colector.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La base recibe la señal de entrada, el emisor permanece a tensión fija y la salida se obtiene por el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El colector está conectado a una tensión fija, la entrada llega por la base y la salida se obtiene por el emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El emisor está conectado a una tensión fija, la entrada llega por el colector y la salida se obtiene por la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>2</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué se denomina configuración de base común a este montaje?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque la base es el punto de referencia compartido por la entrada y la salida del circuito.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la base recibe simultáneamente las señales de entrada y salida del circuito.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la base permite amplificar la corriente que circula entre el emisor y el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la base está conectada directamente a la resistencia que determina la tensión de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>3</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué terminal del transistor entra la señal que se desea amplificar en la configuración de base común?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Por el emisor, desde donde produce una corriente que se transfiere al colector.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Por la base, desde donde se distribuye hacia el emisor y el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Por el colector, desde donde se transmite hacia el emisor para producir la amplificación.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Por la base, desde donde se transforma directamente en una tensión de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>4</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué terminal se obtiene la señal amplificada en tensión en la configuración de base común?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Por el colector, donde se encuentra la resistencia que transforma la corriente en tensión.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Por el emisor, donde se encuentra la resistencia que transforma la tensión en corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Por la base, donde se encuentra la resistencia que amplifica directamente la señal.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Por el colector, donde se genera una corriente mayor que la corriente de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>5</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué tipo de amplificación realiza principalmente un transistor en configuración de base común?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Amplifica la tensión de la señal de entrada, manteniendo aproximadamente igual la corriente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Amplifica la corriente de la señal de entrada, manteniendo aproximadamente igual la tensión.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Amplifica simultáneamente la tensión y la corriente de la señal de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Reduce la tensión de la señal de entrada y aumenta proporcionalmente la corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>6</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué característica de las señales de entrada hace especialmente útil la configuración de base común?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Permite amplificar señales de poca tensión procedentes de componentes que generan corrientes relativamente altas.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Permite amplificar señales de mucha tensión procedentes de componentes que generan corrientes muy pequeñas.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Permite aumentar la corriente de señales débiles procedentes de componentes que generan poca tensión.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Permite transformar señales de corriente continua en señales de corriente alterna de mayor amplitud.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>7</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué función desempeñan las resistencias R1 y R2 en el circuito simulado?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Mantienen una tensión fija en la base para polarizar correctamente el transistor.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Transforman la corriente del colector en una tensión de salida amplificada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Regulan directamente la amplitud de la señal alterna que genera la entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Impiden que la corriente del emisor llegue al colector durante los semiciclos negativos.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>08</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué es importante mantener una tensión fija en la base mediante R1 y R2?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Para que el transistor funcione con corrientes positivas aunque la señal de entrada tenga valores positivos y negativos.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Para que la señal de entrada mantenga siempre una tensión positiva durante todo el ciclo.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Para conseguir que la corriente del colector sea siempre mayor que la corriente del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Para evitar que la señal de entrada alterna produzca variaciones de corriente en el transistor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>09</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué función realiza el transistor NPN cuando recibe una pequeña señal de tensión por el emisor en la configuración de base común?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Produce una corriente en el emisor y la transfiere hacia el colector.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Convierte directamente la tensión del emisor en una corriente de base amplificada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Transforma la corriente del colector en una tensión de base constante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Genera una nueva señal alterna sin utilizar la corriente procedente del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>10</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué componente transforma la corriente del colector en una tensión de salida?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">iVBORw0KGgoAAAANSUhEUgAAAkwAAAGdCAAAAADFhXMIAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABdfSURBVHja7d1/cBzlfcfxZ8/IEzoru9PSTk42Lf2DchKhQ2GqszOkf1WyO830F/WJlnamaWopkzBpJ6Nzpu0fNcaSTCCdAmNLwaRpmmLLLQWCAevEbxwDlpKYX6YBX3EJ5UctbcAGQo2t3T7Ps7t3e7+k092Z2717f2aQbu9W0uF7zfM8+91nnxUOIQ2K4J+AgImAiYCJEDARMBEwETARAiYCpnOYdw5+6+B7fK5gagClHRcJIX5t51k+WTDVmx1CZ8VuPtmoY8pcIGIdK5sZ4Wdl5HKeYfTYYMrlAkHqyjobTLlfRurL6gUw+YnBob78Mphy6Wj6aCW6Yyb9b9dPN5eL+ixXNvV/Z6dL6WcnI/dBHDLAFDJMzm71mcSiZwlMIcQUivcAJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEplpzYmzEy5DCdPF2f/M+G0xgqqE9Kpe0j2mLt4fZf1htWlu6hLlpHkxgqglTMq2SFKbS1COS6ZRhzoEJTLVgGra9B322M2FskltjxmYbTGCqHZNcZX3B2dL5in6YXAATmMph8obdv33V5/X33zUqY3IzE+sDE5iqKQjsKo9p2kh4gvZ1i2cYM4Gpdkz7OsVe20UlzL02mMBUCyZvFGXucp/alx7sFLsYgIOpFkyqNNAlgsdvM6vEK2ACU43dnNVToGnIGLHBBKYax0zZVSIwUMof4oEJTMsfgI/psvdAp659Dxh7wQSm2ksD64Usfg/orZmYSZ0JTHVgysbElG155+aoM4GpHkzyUXzBsQbi/gQCMIFpmZiiFDCBCUxgAhOYwAQmMIEJTGACE5jABCYwhRjTjDGlHod02jeYooTJ6hZgAlNDMElLYPqY84mVfvQU19xWb8QxyZnfCTA1oT0qlxymjP9MctJ/alTYoccUM6fSgTHThJGYA1MIMMX1VdYpIca9ga0ZAUwbjsnJAjlMIbfURpiS/gPT9ixFAJPjBDCF3VJLYdKjpI6YiHXoB+UxOUmRkV/TwoxHDNNU2C21Eqaiv3x0MUwZkcgmo4UpborNNphChcnqFHJ1o0zaciKGSSS84zowhQXTTEIM5pqoaLVMc5ncagNgajImP76lqGGSR3MD4bxcrg0xxfXya0nLiS4ma5X5CphC082lRMKOLiZ5JWao6+DtNmbqjnI3p5a03GuDKTQDcKHLTBHCFKG0XWkgLeI2mMDUEExOl0iDCUyNwSSLBMfABKY6MIU0YAITmMAEJjCBCUxgAhOYwAQmMIEJTGCKFCYrZQozZRW8nu1UZcyMXw8HE5iqw5SQa9QmRaJAU78AE5iWj2lcpBx1inc08PKkCA2mT6ZUfu/itUn94AoBphBjSutpJxnRn3/V6gxPy7TonTDBFDpMk7otGgx0cua8kceU0k0XmMC0NKasGc84mYQ5E+jkRp08pqZZAlMEB+DqWnARsGSpI7kcpuZZAlP0MFkJkZJLViSy/muD5rE8pnTzLDnOA35uVqyuuN/ffMEBUzgxJfXKJ+OB+XHquM7DlBBiMgQfRLkiAZjCh8kSCXfQ7U2xtLr09U4eJtFvmvNgAlN1mPwpu2nvwpT81b1JXS9IBw/zwASm5bRMWb3sl7xMJT3uHs11iSkwgWk5Y6aZ3JjJTb40IFeEsMEEpqowycpAvzyaU7WB/FUqAUzOhubWwcEUIUxOVs8ayDqVMGU7zWNgAlNVmCIQMIEJTGACE5jABCYwgQlMYcC0Svirf89Udf+UsVEbTGAqj2nA2OU9O5R7tEimY8NgAlMFTDNGn/fsGrOKOxSACUyLjJnWeP3cTGyTDSYw1YVpizFiu/1d0Q0KrIFOYW5Spfv1Qg+m5Jhqvfq/PmCDCUxlMWVj7o0JVsULh9/ZVaIvnTLMZ4KYJgaM5HCzTg2BKfylgXVCLSW/r/j2BOuFGo9PqKXB85jo5sC0KKYJ3c8NGK+UbbDWS2pgavRf7jiq8+ydz+rv97UMJmtVQt3qoqjI5KvZYhywwdTov7zonTCjjEk3ShPFRSYwgakWTPtkP7ehuMgEJjDVgslZk5grKTLlx0zPyP/mNC8wgWlJTEPGsFFyF8zA0Zx7omWjAaZGpDcX9ZkYua3PtgambMyMl5zjDdSZpmNiU7pLrkKlMCWoM7XSe2g4JnlrsDLtTTZXAXemu4XYNK9nFQwZYg8VcDCd2/lM1pYuYfYdDv6JMW/djF7V7G30NoYXcjs/k995tdiZ2/hqrO8smNoZk9UjzGRciGCFYWMQ02qRx6R27pU75wFdY/TlOtq1gefB1I6YrjESc2q8HiwxrBH5tkeOy84W7xwzT/jPzK4QJ3IPzbN0c5HHNB1YzmmZUwOsmD7DJ0df+abJipn5Yf2+WL7psVaIl9X3SwNNUL45+oKxaQFMocfUtwQQK5OPtbzfP7vOPR2zPnC+eDrgRxY/t+demF2f2zm3w47YJWf94dPTNphCnKMphenn7z7Xx2FWsGfbYvQmDXlAOOfC6ZNLVcWHA42OtTbYDXqtlWzCLjnL0VyI89Hn3Q6s+/Fz+3f2dbuD7dz420wqToqMHH/Hk5JTIjem2tcT3FnuvX3BHU9tXwBTiHPQHwzFVjYs5//+G0V/ZUL+lb654Jh8WC5zlu0RalZCj6nGRNOrxGaXykSscGf5hG6RrNW5kTiYQpmvVFoota4Uj5PH1smWp7fkqgRrVaDMKYvpJyrsvFr3cxMVikxgCks+d04w/WJpdySbob6SZzcGJ3Guzh8nFu3s9m8bjYoFdjCFIl/9WFomfaAWEyVN05YgpvVGvugwGwt2abMrZD+XrVRkAlN7jZl0YoEK1aydx2RlSzE5KwrKWWtlTWBHbPMCmMKdv3Y19f7gXP2BiS6vncpjksOjs56fEVuWCRY8P8/YuZ0LMSlIlxpP22AKd97erDTFnzh3RYGYex5lOlD19gbes6o47vdoY7H4WbXzCW/nYJ+WXRF/ecUlFXs5MIUlVVXA60mPnKOiD/3z46MvGKrCNNujqwE9usK0zwV2qVCVTLXzQuFIfbOx0wZTJDCdyxO9s6tkhTLhjcrX605Nzg0QCVm01B2cfF30JrwZKGrn3kTJEF6e+a1YZAJTG2GSV5N3SS7uad713ghpi5xUl/DO/FrXyNf7pgIbvSWrrqwWmxbABKaPIWACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjAVZJvC9OtgAtMy8vL3VUqe/ht9qdOaBTCBaRmYlJori1qgN37HvWzuM7RMYKoT04Nr3ct5V/7IAROY6sJ0o3dteP8pB0xgqgfTB9d6lm61nfbDdMtFlZZKcNvqCum5C0xlMD31KZfSrz7uOO2HKVPrAi8d/wumEkzf8JqlP3rHaUdMozUvF/QAmIoxfdGztM12HFomWqY6ML10lbfC270tYWkRTJl+eRn6pGqJBv2n+kVm0TFTR0zEOhgzVYtJrjii03fccVob06QwBwdNMelkRdx7yso9CnGig+lvvS7uK7bT4pgsMy6XwJ9RfPrFjPvcuEiDqVGY3vysV6j8dstYqohpXIy7HVtWPhz0e7ksmBqEaepC19JvHHGclsfULwKNlKm/Z0XSAVNjMO3wuri/WHDaAFMiaaVMkVADbiclR066JjAOpsZg+jnvAPcW22kHTCJhxtN6AK6KASnty7TA1BhMbi5+zHHaA5NIqAG4qQHFTd3LpRwwNRDTH/7EaRtMumsb1N/S6mtaF5nA1ChM19tO+2DS3yZ1NUA3SvHSIlNx+bJM0fKiW8BUDtMv3NN6lipiSgrLrRCk3eGSLDmVFJmqO7GSAVMJptVfetVx2gfToHvoNuhaGBeTg6VFppGqMI2CqbQ0YDvthEmeRNEDcLdvs0QqXlpkomUCU1WYZGOkz815FGTNqUyRqXjMVGZy3Mc+ZupQ8xPAFC5MzqS820H/jL8hqikyNb9VOHOdBn3dGTCFClMku5gve33rXx4KaybBFBFMb50nIhEwRQDTHQJMYGpQvgMmMDUqD4IJTI3Kh5d7n1ZnX39IcxWYonI0d8TUlszwzl+kNBAZTM7xmLqf+3EHTGBqjfcAJjCBCUwRxLT2ThtMYGoMJiE2/BhMYGoQJhHfDyYwNQiTECM2mMDUIEwidRJMYKob0ydcTd0HwQSmejFdPuC1Tzt1V3ccTGCqGdOV9qinaVBqeuvCu20wgalmTM79cVfT+hee7RdXL4AJTLVjcn680dV0vppHMGmDCUy1Y3KcLfkDu6vPgglM9WBy7vyZnKa9NpjAVA8m5/l1uSVRzoIJTHVhcg74y36JPTaYwFQPph/+Vq6fu/BdMIGpDkxvXJsfgos13wMTmGrH9J9/fFHwmpVdNpjAVPuYyTl+77arL/Y1fcoGE5hqx6RyZnbz+a6ma7mtKpiWg2loUKYYzWsbNKYubvgMpgZEj8W7aZnA1IAcUpj6wQQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwNSMjOSyQr6HFfnNKGOaNhbA1KT2qFx6/R0y/jPJSb09mhAiMQomMNWEKZ5WSQkxLjdTajMuUiHGNBBPmEkzUotZtA+mpP/AtOWXfvnQSoiZ8GKyMt1i05RNyxRiTE5SZJxxoTu7SZEOcTc31LnLAFOTMHnD7mt+8xr9/a8WwZR7MsyYBkbtgXEwhaIgcLQ8JqtTzPtPptwGitIAmGrCNJMQg/5zMyJugwlMNWDyk7dk1jX+zrdwM0YyiGCdsMHU4phUaSApklbA0ng9f3JA7PJHyoWrUYKpTbq5lEh4n9ekadZlSbZH/kffZc7TzbXjmKnb6+bGhVlvjanL6+dmjJQNprYcgAtdGWiAJXkfHfcuuwNiquB51c1tMfamO2XPWjWOUwcuufLTl22aOw2mCJUG0uoQLttZvyUna7hdZmfRMaGLKW4OyvM1w1VoOv3i3V/fmsvY7ifeBFNEMMneKa1OzSV16ho2rRPH1ODLGC6LaV5xW7L2cHJ2z9aS3Db1KpgigUkWCY7F/TpBXRXwcd3PDWhSJZi0sKUO7E4/vLVC/ukYmEKL6VzE6pT9nNWZtMth2ltFleCpG7dWzt7/AVMbYdKN0rixyymHaWpJTEduy8sZve1bd2Ue27/nGzcHOH33AzC1D6ZJ2c9tKCkyVYkp38NNPBpohD587q6R3NjpdTC1DSanKzFfWmSqCtOZf/fA7HiqtOL58l7vxeufB1PbYBoSw8aUUwOmE7d7XB4uX1g69k3v9SfB1C6YsoZZevBfBaY3vZH3fZVvf/ncre4uD9hgag9M8uzMcA2YPtzlQpld7Fe//6/uTofA1CaYaos7JLopu8RuD7iaXgJT2DBZXbpAmRTN7zYOaCPftJbc8dD1umzwNphChiklwoLpsLb0j6eq2PUJvev4R2AKFaaUOJeYMoG7gE8tse8HY1rIf1f1i7+r933UBlN4MMmZ34lzicnK5LNU75XRPo5U+Zv/We/9LpjCgykpRjMBTDOm2bSrL+f1OOix3PaTOhV3P6mLCPfbYAoNpsGME8DUTEvOPQrHzWf8zf3uEdv+ilq+p19/E0xhGoDnMTXV0uu6YTpcOCaSubeiJl28/DcbTGHENN/ZREvOg4rGTp/GI/kpAo9U+okfan7vgSmMmBK5C1SakVuUjOe8jQ9H85hGflrpR+5QL/8ATGHEZPY3cYWBN1Qzs8PH/LhmNDmpvz2+6Khp0gZTCDHNWJ1m0+bEPqZg/IcH4/QOtbXHdrSmsf+r8DMnFMBtH4EpjANweZ1Tsln/3HrmyQvBhmmbHA29f8OiTdO4evUomEKJSX5p0uon7+rBtNcEfagbpmn1cFo3TZVGTQ8vfrgHpqZimhGNuKC71sLAv3gsHtVzKfUpuve26bMmFX7qNfVT3wFTODE5g/m1UGqMZeTPxM1skBd2Hy6z0wax13/Yqfm+pFjcEzyUe8jdeGixA7qfqJ8aB1N4MDU4GcO9jPOwWmvAHBw0RRlNE7kJ4vuMTeqRnjDwcGAsvv19d+ODkcKTLAU5ozB9DUwti2ksP/e7y1SiSi6fc9sj78kBd/eH8+Vv91AuV6p8pPSA7vu3ftujdpN68QyYWhXTUO46Xm8RlIFyTdOA38956xHcmz8ue1I9vCF3ZdxPt6vtJwI/q+Yy7XYt6kkrb4OpVTGt89sc2Ubppb7UNXQZY3i0S619MtktzEFbdYbuIjkT3noEelr3a/rH7gyMmHKjphvz1aQzX8uf4L1pyQnjYIoyJiORNt0lc7xrByQkicmUa590ipRIeSugeGs4bfDasaKWaSQw29I9oDuY2z6oj/Xcvk1f5jsHphbFlDWkpEF5iwNbXoHiYUpKTKqvk1+n1B5JLU01W5a/6GVgzCRP+d5a4GNKz03xb3Bh61V2vGXAGTO1NKaZTjVQsrrlupYFmDQadyEd/TWr+7kJw1v0Mng05xQN2E9eH2yaDgZmWHI01+LdnJtJaaUA06Bm5JIS7qI682qA5dVIg3WmkuiLVm50D+hO6xHTAZs6U/tgUm4KxkzDxZhUo5R1i0xOUQW8OO8GJvTqItTWd9wXqIC3OCZLXzegBkNj7lJM3tFcMSZLtl35mlTBubmSTOfK4G51fNrzw7m51sY0JDxBg3agzlQGk3x+vju/HkHBrIHivL/db5p0w3SDP7tSzxp40QFTi2LKGIl5dZWwOuT3KuBSTDlMcsnLwKKXBfOZSuKXwQur48xnavVubkCVBkx9k4JM7txcOUzSWmDRy8KZlsX5QDdNtz+/WzdM3rkUZlq2/gB8XN2X1T1ZkvFnDZTFNFRwZ5WCOeAleSiwCGGuOs4c8CZgiqV0ej7Zo79vDOUqKIVXpxTHLYNvzU90crg6pTmYFr0TZlhSdN1ccXQhamvBNF2umwNTpRRd0VtJU84SV/SCqWKK1xooztH9KjlLrDUApsWqCqyCEnJMD+RynnwP5+U3w/cvvqz1me5jfaZmJgzvYfF4K8edrGJXVo4D0xJhTUswNS6stgumhqW6dcDvZB1wMFUR7lAApsaFe6eAqXGp7q5O27irE5iqCfebA1Pjwp0wwdTALHqP3knu0Qum5YS7h4OpgTk5u6dU0m2ZVx0HTGCqoXl68e6v5yGN7X7iTSeiAVM4curAJVd++rJNc6edCAdMIckhta5hv+2ACUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMDk5nhM3WD1ePQ+iJ0K0y+dAlN4MB0x9W3mzCNR+xzuMPQbT5wCk5cO9e+xspkxvJsWGiujlQ7/botfssHkJiZInbkUTP4vI3XnNTC5uQAL9Wbtu2Byk7lAxDpCMfQQERsznee/78vp5kKTv/M+k3+I2Pu2Uu6hw9r9YApNzlynP5PrzkTtjb91hXrfK26PdNWyxTA5zsEb/vyGpyP4vnUF/DNUwEmjMHE6hYAJTGACE5jARMBEwAQmMIEJTGAiYAITmMAEJjARMBEwgQlMYAITmAiYCJjABCYwEZUf3ToSzJDCdPH2gufussFEqsjTRhVX0f2JDSaydD5XDSbxX2AiYCJ0c2BqhQH4yMgX/+zvi55hAE7aNmAiYGqVzB8qkyyYyPKztfw4/A9sMJHltkuVjul222Aiy8vzlTBdDyay3CQrYJqhmyPLzdyX+8vkTx9hAE4oDRACJgImUpJbf8Vbw7n3KTCRupLJVwgus8FE6slYoNz0OpgILROYGDOBiYCJgIkQMBEwETARMBECJgIm0qL5fyS8f/ZJab01AAAAAElFTkSuQmCC</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La resistencia R3, conectada en la parte del colector.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Las resistencias R1 y R2, conectadas en la parte de la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El generador de señal alterna, conectado a la entrada del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La unión entre la base y el emisor, que regula la tensión de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>11</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué ocurre con la amplificación de tensión cuando aumenta el valor de la resistencia R3, manteniendo las demás condiciones?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Aumenta la tensión de salida y, por tanto, la amplificación de tensión.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Disminuye la tensión de salida porque circula menos corriente por el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumenta la corriente de entrada, pero la tensión de salida permanece constante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Disminuye la amplificación de tensión porque R3 absorbe parte de la señal de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>12</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué afirmación describe correctamente la relación entre la corriente de entrada y la corriente de salida en esta etapa?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La corriente se transfiere del emisor al colector sin que la etapa amplifique la corriente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente del colector es mucho mayor que la del emisor gracias a la resistencia R3.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente de salida aumenta porque R1 y R2 multiplican la corriente de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La corriente del emisor se transforma en una corriente de base que después se amplifica.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>13</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué característica de la resistencia R3 permite aumentar la amplificación de tensión?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Convierte la corriente del colector en una tensión de salida cuyo valor aumenta al incrementar su resistencia.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantiene fija la tensión de la base y permite que aumente la corriente del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Convierte la señal alterna de entrada en una corriente de mayor intensidad.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Evita las variaciones de corriente del colector para estabilizar la tensión de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>14</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué representa el valor de 0,050 voltios de pico indicado para el generador de señal alterna?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">iVBORw0KGgoAAAANSUhEUgAAAkwAAAGdCAAAAADFhXMIAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABdfSURBVHja7d1/cBzlfcfxZ8/IEzoru9PSTk42Lf2DchKhQ2GqszOkf1WyO830F/WJlnamaWopkzBpJ6Nzpu0fNcaSTCCdAmNLwaRpmmLLLQWCAevEbxwDlpKYX6YBX3EJ5UctbcAGQo2t3T7Ps7t3e7+k092Z2717f2aQbu9W0uF7zfM8+91nnxUOIQ2K4J+AgImAiYCJEDARMBEwETARAiYCpnOYdw5+6+B7fK5gagClHRcJIX5t51k+WTDVmx1CZ8VuPtmoY8pcIGIdK5sZ4Wdl5HKeYfTYYMrlAkHqyjobTLlfRurL6gUw+YnBob78Mphy6Wj6aCW6Yyb9b9dPN5eL+ixXNvV/Z6dL6WcnI/dBHDLAFDJMzm71mcSiZwlMIcQUivcAJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEplpzYmzEy5DCdPF2f/M+G0xgqqE9Kpe0j2mLt4fZf1htWlu6hLlpHkxgqglTMq2SFKbS1COS6ZRhzoEJTLVgGra9B322M2FskltjxmYbTGCqHZNcZX3B2dL5in6YXAATmMph8obdv33V5/X33zUqY3IzE+sDE5iqKQjsKo9p2kh4gvZ1i2cYM4Gpdkz7OsVe20UlzL02mMBUCyZvFGXucp/alx7sFLsYgIOpFkyqNNAlgsdvM6vEK2ACU43dnNVToGnIGLHBBKYax0zZVSIwUMof4oEJTMsfgI/psvdAp659Dxh7wQSm2ksD64Usfg/orZmYSZ0JTHVgysbElG155+aoM4GpHkzyUXzBsQbi/gQCMIFpmZiiFDCBCUxgAhOYwAQmMIEJTGACE5jABCYwhRjTjDGlHod02jeYooTJ6hZgAlNDMElLYPqY84mVfvQU19xWb8QxyZnfCTA1oT0qlxymjP9MctJ/alTYoccUM6fSgTHThJGYA1MIMMX1VdYpIca9ga0ZAUwbjsnJAjlMIbfURpiS/gPT9ixFAJPjBDCF3VJLYdKjpI6YiHXoB+UxOUmRkV/TwoxHDNNU2C21Eqaiv3x0MUwZkcgmo4UpborNNphChcnqFHJ1o0zaciKGSSS84zowhQXTTEIM5pqoaLVMc5ncagNgajImP76lqGGSR3MD4bxcrg0xxfXya0nLiS4ma5X5CphC082lRMKOLiZ5JWao6+DtNmbqjnI3p5a03GuDKTQDcKHLTBHCFKG0XWkgLeI2mMDUEExOl0iDCUyNwSSLBMfABKY6MIU0YAITmMAEJjCBCUxgAhOYwAQmMIEJTGCKFCYrZQozZRW8nu1UZcyMXw8HE5iqw5SQa9QmRaJAU78AE5iWj2lcpBx1inc08PKkCA2mT6ZUfu/itUn94AoBphBjSutpJxnRn3/V6gxPy7TonTDBFDpMk7otGgx0cua8kceU0k0XmMC0NKasGc84mYQ5E+jkRp08pqZZAlMEB+DqWnARsGSpI7kcpuZZAlP0MFkJkZJLViSy/muD5rE8pnTzLDnOA35uVqyuuN/ffMEBUzgxJfXKJ+OB+XHquM7DlBBiMgQfRLkiAZjCh8kSCXfQ7U2xtLr09U4eJtFvmvNgAlN1mPwpu2nvwpT81b1JXS9IBw/zwASm5bRMWb3sl7xMJT3uHs11iSkwgWk5Y6aZ3JjJTb40IFeEsMEEpqowycpAvzyaU7WB/FUqAUzOhubWwcEUIUxOVs8ayDqVMGU7zWNgAlNVmCIQMIEJTGACE5jABCYwgQlMYcC0Svirf89Udf+UsVEbTGAqj2nA2OU9O5R7tEimY8NgAlMFTDNGn/fsGrOKOxSACUyLjJnWeP3cTGyTDSYw1YVpizFiu/1d0Q0KrIFOYW5Spfv1Qg+m5Jhqvfq/PmCDCUxlMWVj7o0JVsULh9/ZVaIvnTLMZ4KYJgaM5HCzTg2BKfylgXVCLSW/r/j2BOuFGo9PqKXB85jo5sC0KKYJ3c8NGK+UbbDWS2pgavRf7jiq8+ydz+rv97UMJmtVQt3qoqjI5KvZYhywwdTov7zonTCjjEk3ShPFRSYwgakWTPtkP7ehuMgEJjDVgslZk5grKTLlx0zPyP/mNC8wgWlJTEPGsFFyF8zA0Zx7omWjAaZGpDcX9ZkYua3PtgambMyMl5zjDdSZpmNiU7pLrkKlMCWoM7XSe2g4JnlrsDLtTTZXAXemu4XYNK9nFQwZYg8VcDCd2/lM1pYuYfYdDv6JMW/djF7V7G30NoYXcjs/k995tdiZ2/hqrO8smNoZk9UjzGRciGCFYWMQ02qRx6R27pU75wFdY/TlOtq1gefB1I6YrjESc2q8HiwxrBH5tkeOy84W7xwzT/jPzK4QJ3IPzbN0c5HHNB1YzmmZUwOsmD7DJ0df+abJipn5Yf2+WL7psVaIl9X3SwNNUL45+oKxaQFMocfUtwQQK5OPtbzfP7vOPR2zPnC+eDrgRxY/t+demF2f2zm3w47YJWf94dPTNphCnKMphenn7z7Xx2FWsGfbYvQmDXlAOOfC6ZNLVcWHA42OtTbYDXqtlWzCLjnL0VyI89Hn3Q6s+/Fz+3f2dbuD7dz420wqToqMHH/Hk5JTIjem2tcT3FnuvX3BHU9tXwBTiHPQHwzFVjYs5//+G0V/ZUL+lb654Jh8WC5zlu0RalZCj6nGRNOrxGaXykSscGf5hG6RrNW5kTiYQpmvVFoota4Uj5PH1smWp7fkqgRrVaDMKYvpJyrsvFr3cxMVikxgCks+d04w/WJpdySbob6SZzcGJ3Guzh8nFu3s9m8bjYoFdjCFIl/9WFomfaAWEyVN05YgpvVGvugwGwt2abMrZD+XrVRkAlN7jZl0YoEK1aydx2RlSzE5KwrKWWtlTWBHbPMCmMKdv3Y19f7gXP2BiS6vncpjksOjs56fEVuWCRY8P8/YuZ0LMSlIlxpP22AKd97erDTFnzh3RYGYex5lOlD19gbes6o47vdoY7H4WbXzCW/nYJ+WXRF/ecUlFXs5MIUlVVXA60mPnKOiD/3z46MvGKrCNNujqwE9usK0zwV2qVCVTLXzQuFIfbOx0wZTJDCdyxO9s6tkhTLhjcrX605Nzg0QCVm01B2cfF30JrwZKGrn3kTJEF6e+a1YZAJTG2GSV5N3SS7uad713ghpi5xUl/DO/FrXyNf7pgIbvSWrrqwWmxbABKaPIWACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjAVZJvC9OtgAtMy8vL3VUqe/ht9qdOaBTCBaRmYlJori1qgN37HvWzuM7RMYKoT04Nr3ct5V/7IAROY6sJ0o3dteP8pB0xgqgfTB9d6lm61nfbDdMtFlZZKcNvqCum5C0xlMD31KZfSrz7uOO2HKVPrAi8d/wumEkzf8JqlP3rHaUdMozUvF/QAmIoxfdGztM12HFomWqY6ML10lbfC270tYWkRTJl+eRn6pGqJBv2n+kVm0TFTR0zEOhgzVYtJrjii03fccVob06QwBwdNMelkRdx7yso9CnGig+lvvS7uK7bT4pgsMy6XwJ9RfPrFjPvcuEiDqVGY3vysV6j8dstYqohpXIy7HVtWPhz0e7ksmBqEaepC19JvHHGclsfULwKNlKm/Z0XSAVNjMO3wuri/WHDaAFMiaaVMkVADbiclR066JjAOpsZg+jnvAPcW22kHTCJhxtN6AK6KASnty7TA1BhMbi5+zHHaA5NIqAG4qQHFTd3LpRwwNRDTH/7EaRtMumsb1N/S6mtaF5nA1ChM19tO+2DS3yZ1NUA3SvHSIlNx+bJM0fKiW8BUDtMv3NN6lipiSgrLrRCk3eGSLDmVFJmqO7GSAVMJptVfetVx2gfToHvoNuhaGBeTg6VFppGqMI2CqbQ0YDvthEmeRNEDcLdvs0QqXlpkomUCU1WYZGOkz815FGTNqUyRqXjMVGZy3Mc+ZupQ8xPAFC5MzqS820H/jL8hqikyNb9VOHOdBn3dGTCFClMku5gve33rXx4KaybBFBFMb50nIhEwRQDTHQJMYGpQvgMmMDUqD4IJTI3Kh5d7n1ZnX39IcxWYonI0d8TUlszwzl+kNBAZTM7xmLqf+3EHTGBqjfcAJjCBCUwRxLT2ThtMYGoMJiE2/BhMYGoQJhHfDyYwNQiTECM2mMDUIEwidRJMYKob0ydcTd0HwQSmejFdPuC1Tzt1V3ccTGCqGdOV9qinaVBqeuvCu20wgalmTM79cVfT+hee7RdXL4AJTLVjcn680dV0vppHMGmDCUy1Y3KcLfkDu6vPgglM9WBy7vyZnKa9NpjAVA8m5/l1uSVRzoIJTHVhcg74y36JPTaYwFQPph/+Vq6fu/BdMIGpDkxvXJsfgos13wMTmGrH9J9/fFHwmpVdNpjAVPuYyTl+77arL/Y1fcoGE5hqx6RyZnbz+a6ma7mtKpiWg2loUKYYzWsbNKYubvgMpgZEj8W7aZnA1IAcUpj6wQQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwNSMjOSyQr6HFfnNKGOaNhbA1KT2qFx6/R0y/jPJSb09mhAiMQomMNWEKZ5WSQkxLjdTajMuUiHGNBBPmEkzUotZtA+mpP/AtOWXfvnQSoiZ8GKyMt1i05RNyxRiTE5SZJxxoTu7SZEOcTc31LnLAFOTMHnD7mt+8xr9/a8WwZR7MsyYBkbtgXEwhaIgcLQ8JqtTzPtPptwGitIAmGrCNJMQg/5zMyJugwlMNWDyk7dk1jX+zrdwM0YyiGCdsMHU4phUaSApklbA0ng9f3JA7PJHyoWrUYKpTbq5lEh4n9ekadZlSbZH/kffZc7TzbXjmKnb6+bGhVlvjanL6+dmjJQNprYcgAtdGWiAJXkfHfcuuwNiquB51c1tMfamO2XPWjWOUwcuufLTl22aOw2mCJUG0uoQLttZvyUna7hdZmfRMaGLKW4OyvM1w1VoOv3i3V/fmsvY7ifeBFNEMMneKa1OzSV16ho2rRPH1ODLGC6LaV5xW7L2cHJ2z9aS3Db1KpgigUkWCY7F/TpBXRXwcd3PDWhSJZi0sKUO7E4/vLVC/ukYmEKL6VzE6pT9nNWZtMth2ltFleCpG7dWzt7/AVMbYdKN0rixyymHaWpJTEduy8sZve1bd2Ue27/nGzcHOH33AzC1D6ZJ2c9tKCkyVYkp38NNPBpohD587q6R3NjpdTC1DSanKzFfWmSqCtOZf/fA7HiqtOL58l7vxeufB1PbYBoSw8aUUwOmE7d7XB4uX1g69k3v9SfB1C6YsoZZevBfBaY3vZH3fZVvf/ncre4uD9hgag9M8uzMcA2YPtzlQpld7Fe//6/uTofA1CaYaos7JLopu8RuD7iaXgJT2DBZXbpAmRTN7zYOaCPftJbc8dD1umzwNphChiklwoLpsLb0j6eq2PUJvev4R2AKFaaUOJeYMoG7gE8tse8HY1rIf1f1i7+r933UBlN4MMmZ34lzicnK5LNU75XRPo5U+Zv/We/9LpjCgykpRjMBTDOm2bSrL+f1OOix3PaTOhV3P6mLCPfbYAoNpsGME8DUTEvOPQrHzWf8zf3uEdv+ilq+p19/E0xhGoDnMTXV0uu6YTpcOCaSubeiJl28/DcbTGHENN/ZREvOg4rGTp/GI/kpAo9U+okfan7vgSmMmBK5C1SakVuUjOe8jQ9H85hGflrpR+5QL/8ATGHEZPY3cYWBN1Qzs8PH/LhmNDmpvz2+6Khp0gZTCDHNWJ1m0+bEPqZg/IcH4/QOtbXHdrSmsf+r8DMnFMBtH4EpjANweZ1Tsln/3HrmyQvBhmmbHA29f8OiTdO4evUomEKJSX5p0uon7+rBtNcEfagbpmn1cFo3TZVGTQ8vfrgHpqZimhGNuKC71sLAv3gsHtVzKfUpuve26bMmFX7qNfVT3wFTODE5g/m1UGqMZeTPxM1skBd2Hy6z0wax13/Yqfm+pFjcEzyUe8jdeGixA7qfqJ8aB1N4MDU4GcO9jPOwWmvAHBw0RRlNE7kJ4vuMTeqRnjDwcGAsvv19d+ODkcKTLAU5ozB9DUwti2ksP/e7y1SiSi6fc9sj78kBd/eH8+Vv91AuV6p8pPSA7vu3ftujdpN68QyYWhXTUO46Xm8RlIFyTdOA38956xHcmz8ue1I9vCF3ZdxPt6vtJwI/q+Yy7XYt6kkrb4OpVTGt89sc2Ubppb7UNXQZY3i0S619MtktzEFbdYbuIjkT3noEelr3a/rH7gyMmHKjphvz1aQzX8uf4L1pyQnjYIoyJiORNt0lc7xrByQkicmUa590ipRIeSugeGs4bfDasaKWaSQw29I9oDuY2z6oj/Xcvk1f5jsHphbFlDWkpEF5iwNbXoHiYUpKTKqvk1+n1B5JLU01W5a/6GVgzCRP+d5a4GNKz03xb3Bh61V2vGXAGTO1NKaZTjVQsrrlupYFmDQadyEd/TWr+7kJw1v0Mng05xQN2E9eH2yaDgZmWHI01+LdnJtJaaUA06Bm5JIS7qI682qA5dVIg3WmkuiLVm50D+hO6xHTAZs6U/tgUm4KxkzDxZhUo5R1i0xOUQW8OO8GJvTqItTWd9wXqIC3OCZLXzegBkNj7lJM3tFcMSZLtl35mlTBubmSTOfK4G51fNrzw7m51sY0JDxBg3agzlQGk3x+vju/HkHBrIHivL/db5p0w3SDP7tSzxp40QFTi2LKGIl5dZWwOuT3KuBSTDlMcsnLwKKXBfOZSuKXwQur48xnavVubkCVBkx9k4JM7txcOUzSWmDRy8KZlsX5QDdNtz+/WzdM3rkUZlq2/gB8XN2X1T1ZkvFnDZTFNFRwZ5WCOeAleSiwCGGuOs4c8CZgiqV0ej7Zo79vDOUqKIVXpxTHLYNvzU90crg6pTmYFr0TZlhSdN1ccXQhamvBNF2umwNTpRRd0VtJU84SV/SCqWKK1xooztH9KjlLrDUApsWqCqyCEnJMD+RynnwP5+U3w/cvvqz1me5jfaZmJgzvYfF4K8edrGJXVo4D0xJhTUswNS6stgumhqW6dcDvZB1wMFUR7lAApsaFe6eAqXGp7q5O27irE5iqCfebA1Pjwp0wwdTALHqP3knu0Qum5YS7h4OpgTk5u6dU0m2ZVx0HTGCqoXl68e6v5yGN7X7iTSeiAVM4curAJVd++rJNc6edCAdMIckhta5hv+2ACUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMAEJjCBCUxgAhOYwAQmMIEJTGACE5jABCYwgQlMYAITmMDk5nhM3WD1ePQ+iJ0K0y+dAlN4MB0x9W3mzCNR+xzuMPQbT5wCk5cO9e+xspkxvJsWGiujlQ7/botfssHkJiZInbkUTP4vI3XnNTC5uQAL9Wbtu2Byk7lAxDpCMfQQERsznee/78vp5kKTv/M+k3+I2Pu2Uu6hw9r9YApNzlynP5PrzkTtjb91hXrfK26PdNWyxTA5zsEb/vyGpyP4vnUF/DNUwEmjMHE6hYAJTGACE5jARMBEwAQmMIEJTGAiYAITmMAEJjARMBEwgQlMYAITmAiYCJjABCYwEZUf3ToSzJDCdPH2gufussFEqsjTRhVX0f2JDSaydD5XDSbxX2AiYCJ0c2BqhQH4yMgX/+zvi55hAE7aNmAiYGqVzB8qkyyYyPKztfw4/A9sMJHltkuVjul222Aiy8vzlTBdDyay3CQrYJqhmyPLzdyX+8vkTx9hAE4oDRACJgImUpJbf8Vbw7n3KTCRupLJVwgus8FE6slYoNz0OpgILROYGDOBiYCJgIkQMBEwETARMBECJgIm0qL5fyS8f/ZJab01AAAAAElFTkSuQmCC</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La amplitud máxima de la pequeña señal de entrada de tensión que introduce el generador.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión de entrada fija que mantienen las resistencias R1 y R2 en la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La tensión máxima que aparece en la resistencia R3 a la salida del circuito.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La diferencia de tensión entre los terminales del colector y del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>15</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué relación existe entre la señal que entra por el emisor y la señal que aparece en el colector?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La señal de entrada produce variaciones de corriente que generan una señal de mayor tensión en la salida.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La señal de entrada produce una corriente amplificada que aparece directamente en el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La señal de entrada modifica la tensión de la base y esta genera una señal de menor tensión en el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La señal de entrada se transmite directamente al colector sin producir variaciones de corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>16</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué se puede afirmar que en una etapa en base común existe amplificación de tensión, pero no de corriente?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque la resistencia R3 transforma la corriente transferida en una tensión de mayor amplitud, sin amplificar la corriente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque el transistor aumenta la corriente de salida y mantiene constante la tensión de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque las resistencias R1 y R2 amplifican la tensión y la corriente de forma independiente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque el generador proporciona una corriente mayor que la que circula por el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>17</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué aplicación práctica se menciona para un transistor en configuración de base común?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Amplificar la señal inducida en una bobina, como la producida por un altavoz utilizado como micrófono.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Amplificar la corriente de un altavoz para conseguir que reproduzca un sonido más intenso.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Transformar una señal eléctrica de un micrófono en una señal de corriente continua.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Convertir la tensión de alimentación de un altavoz en una señal alterna de mayor frecuencia.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>18</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Cómo se calcula la ganancia de tensión de la etapa utilizando los valores máximos y mínimos de las señales?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Dividiendo la diferencia entre la tensión máxima y mínima de salida entre la diferencia correspondiente de entrada.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Dividiendo la diferencia entre la tensión máxima y mínima de entrada entre la diferencia correspondiente de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Sumando las tensiones máxima y mínima de salida y dividiendo el resultado entre la tensión máxima de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Restando la tensión mínima de entrada de la tensión máxima de salida y dividiendo entre la tensión mínima de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>19</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Por qué se utilizan las variaciones de tensión máxima y mínima para calcular la ganancia?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque permiten comparar la amplitud de las variaciones de salida con las de entrada.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque permiten calcular la tensión fija de polarización que mantienen R1 y R2.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque permiten conocer directamente la corriente que circula por la resistencia R3.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque permiten determinar la tensión de alimentación a partir de la corriente del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>20</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué relación existe entre el valor de R3 y la tensión de salida?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Al aumentar R3, aumenta la tensión de salida y, por tanto, la ganancia de tensión.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Al aumentar R3, disminuye la tensión de salida y aumenta la ganancia de corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Al disminuir R3, aumenta la tensión de salida porque circula más corriente por la resistencia.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Al modificar R3, cambia únicamente la tensión de la base, pero no la tensión de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>21</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué diferencia fundamental existe entre la función de R1 y R2 y la función de R3?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>R1 y R2 establecen la polarización de la base, mientras que R3 convierte la corriente del colector en tensión de salida.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>R1 y R2 amplifican la tensión de salida, mientras que R3 establece la polarización de la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>R1 y R2 regulan la señal del emisor, mientras que R3 amplifica la corriente que circula por el transistor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>R1 y R2 transforman la corriente del colector en tensión, mientras que R3 mantiene fija la tensión del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>22</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>¿Qué descripción recoge correctamente el funcionamiento completo de la etapa de base común?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La base mantiene una tensión fija, la señal entra por el emisor, el transistor transfiere corriente al colector y R3 genera una tensión de salida amplificada.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La base recibe la señal alterna, el transistor transfiere corriente al emisor y R3 genera una tensión amplificada en la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El colector mantiene una tensión fija, la señal entra por la base y R1 y R2 transforman la corriente en una tensión de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El emisor mantiene una tensión fija, la señal entra por el colector y el transistor amplifica la corriente mediante R3.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>23</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un componente genera una señal de entrada de poca tensión, pero puede proporcionar una corriente relativamente alta. ¿Por qué resulta adecuada la configuración de base común para amplificar esa señal?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Porque la etapa permite aumentar la tensión de la señal manteniendo aproximadamente igual la corriente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la etapa permite aumentar la corriente de la señal sin modificar significativamente su tensión.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la etapa convierte la señal de entrada en una corriente alterna de mayor frecuencia.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Porque la etapa permite mantener constante la tensión de entrada y amplificar simultáneamente la corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>24</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En un circuito de base común, un alumno conecta el generador de señal al colector. ¿Qué modificación debería realizar para recuperar la configuración explicada?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Conectar la señal de entrada al emisor y obtener la salida por el colector.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Conectar la señal de entrada a la base y obtener la salida por el emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Conectar la señal de entrada a la base y obtener la salida por el colector.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Conectar la señal de entrada al colector y obtener la salida por la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>25</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En una simulación, la tensión de entrada varía entre 0,02 V y 0,08 V, mientras que la salida varía entre 2 V y 5 V. ¿Cuál es la ganancia de tensión de la etapa?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>50, porque la variación de salida es de 3 V y la de entrada de 0,06 V.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>25, porque la tensión máxima de salida es 5 V y la de entrada es 0,2 V.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>80, porque la tensión máxima de salida es 5 V y la mínima de entrada es 0,06 V.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>100, porque la tensión máxima de salida es 5 V y la máxima de entrada es 0,05 V.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>26</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un alumno aumenta el valor de R3 y mantiene las demás condiciones del circuito. ¿Qué resultado debe esperar?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Una mayor tensión de salida y un aumento de la amplificación de tensión.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Una mayor corriente de salida y una disminución de la amplificación de tensión.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Una menor tensión de salida y un aumento de la amplificación de corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Una menor tensión de entrada y una tensión de salida prácticamente constante.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>27</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un transistor recibe por el emisor una señal alterna cuya tensión cambia entre valores positivos y negativos. ¿Qué condición permite que siga funcionando con corrientes positivas?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Mantener la base a una tensión fija positiva mediante las resistencias R1 y R2.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Conectar la base directamente al generador de señal alterna.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Aumentar la resistencia R3 para impedir las variaciones de corriente negativas.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Mantener constante la tensión de salida mediante el generador de señal.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>28</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En una etapa de base común, se observa que la corriente transferida al colector apenas cambia de intensidad, pero la tensión de salida aumenta respecto a la entrada. ¿Qué componente explica este resultado?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>La resistencia R3, que transforma la corriente del colector en una tensión mayor.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Las resistencias R1 y R2, que amplifican la corriente procedente del emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>El generador de señal alterna, que aumenta la corriente antes de llegar al transistor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>La base del transistor, que convierte directamente la corriente en una tensión amplificada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>29</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un altavoz se utiliza para captar sonido y genera una pequeña señal eléctrica inducida en su bobina. ¿Qué característica del circuito de base común permite aprovechar esta señal?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Puede amplificar la tensión de una señal procedente de una fuente que genera poca tensión y una corriente relativamente alta.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Puede amplificar la corriente de una señal procedente de una fuente que genera mucha tensión y poca corriente.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Puede transformar directamente las vibraciones del altavoz en una tensión fija aplicada a la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Puede aumentar la corriente del altavoz sin modificar la tensión generada por su bobina.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>30</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>En un montaje experimental, un alumno mide las tensiones máxima y mínima de entrada y salida mediante los osciloscopios. ¿Qué operación debe realizar para conocer la ganancia de tensión?</p>
+         ]]></text>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>Restar los valores extremos de cada señal y dividir la variación de salida entre la de entrada.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Sumar los valores extremos de cada señal y dividir la variación de entrada entre la de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Restar la tensión mínima de entrada de la máxima de salida y dividir entre la tensión máxima de entrada.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>Dividir la tensión máxima de salida entre la tensión mínima de entrada sin calcular las variaciones.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+  <question type="multichoice">
+    <name> <text>31</text> </name>
+    <questiontext format="html">
+      <text><![CDATA[
+         <!-- Copyright © 2026 por Carlos Félix Pardo Martín -->
+         <!-- Licencia Creative Commons Attribution-ShareAlike 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.es -->
+         <p>Un alumno afirma que al aumentar R3 se amplifica la corriente que circula por el transistor. ¿Qué corrección se ajusta al funcionamiento de la etapa?</p> 
+         <p><img src="@@PLUGINFILE@@/00de7b91d292c0cc57f9.png" alt="" role="presentation" class="img-fluid atto_image_button_text-bottom" 
+         width="400"></p>
+         ]]></text>
+      <file name="00de7b91d292c0cc57f9.png" path="/" encoding="base64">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</file>
+    </questiontext>
+    <generalfeedback format="html"> <text></text> </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.5</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="moodle_auto_format"> <text>Correcto.</text> </correctfeedback>
+    <partiallycorrectfeedback format="moodle_auto_format"> <text></text> </partiallycorrectfeedback>
+    <incorrectfeedback format="moodle_auto_format"> <text>Incorrecto.</text> </incorrectfeedback>
+    <answer fraction="100" format="html">
+       <text>R3 aumenta la tensión de salida al transformar la corriente del colector, pero la etapa no amplifica la corriente.</text>
+       <feedback format="html"> <text>Correcto.</text> </feedback>
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>R3 aumenta la corriente del colector y mantiene constante la tensión de salida.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>R3 amplifica simultáneamente la corriente del emisor y la tensión de la base.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+    <answer fraction="-33.333333333333336" format="html">
+       <text>R3 reduce la corriente del colector y aumenta la corriente que entra por el emisor.</text>
+       <feedback format="html"> <text>Incorrecto.</text> </feedback> 
+    </answer>
+    
+  </question>
+
+
+</quiz>
